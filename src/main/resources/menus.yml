@@ -225,7 +225,7 @@ RANK-STORE-MENU:
     DONUT_PLUS:
       MATERIAL: PLAYER_HEAD
       SLOT: 13
-      DISPLAY-NAME: '&fDonut&#00A4FC+'
+      DISPLAY-NAME: '&fBagel&#E8AC41+'
       LORE:
       - '&f9 &7homes'
       - '&f45 &7auction listings'
@@ -235,7 +235,7 @@ RANK-STORE-MENU:
     DONUT_PLUS_PLUS:
       MATERIAL: PLAYER_HEAD
       SLOT: 14
-      DISPLAY-NAME: '&fDonut&#00A4FC++'
+      DISPLAY-NAME: '&fBagel&#E8AC41++'
       LORE:
       - '&f27 &7homes'
       - '&f90 &7auction listings'
@@ -245,7 +245,7 @@ RANK-STORE-MENU:
     DONUT_PLUS_PLUS_PLUS:
       MATERIAL: PLAYER_HEAD
       SLOT: 15
-      DISPLAY-NAME: '&fDonut&#00A4FC+++'
+      DISPLAY-NAME: '&fBagel&#E8AC41+++'
       LORE:
       - '&f90 &7homes'
       - '&f90 &7auction listings'
@@ -493,11 +493,11 @@ PREFERENCES-MENU:
       - '&7Show the combat countdown on your action bar'
       - '&fNow: {status}'
     DISPLAY_DONUT_PLUS:
-      DISPLAY-NAME: '&#6BF18DDisplay Donut+'
+      DISPLAY-NAME: '&#6BF18DDisplay Bagel+'
       MATERIAL: FEATHER
       SLOT: 22
       LORE:
-      - '&7Display your premium Donut+ status'
+      - '&7Display your premium Bagel+ status'
       - '&fNow: {status}'
     MONEY_NAMETAGS:
       DISPLAY-NAME: '&#6BF18DMoney Nametags'
@@ -1303,7 +1303,7 @@ GUIDE-MENU:
     PAGE-INFO-SLOT: 22
     NEXT-SLOT: 26
     PAGE-INFO-MATERIAL: BOOK
-    PAGE-INFO-NAME: '&#00A4FCHelp Pages'
+    PAGE-INFO-NAME: '&#E8AC41Help Pages'
     PAGE-INFO-LORE:
     - '&7Page: &f{page}&7/&f{pages}'
     - '&7Click the arrows to keep reading.'
@@ -1315,7 +1315,7 @@ GUIDE-MENU:
         SERVER:
           MATERIAL: LANTERN
           SLOT: 10
-          NAME: '&#00A4FCYour Server'
+          NAME: '&#E8AC41BagelSMP'
           LORE:
           - '&fA survival world with its own economy.'
           - '&fSettle down and make your name.'
@@ -1326,7 +1326,7 @@ GUIDE-MENU:
         ECONOMY:
           MATERIAL: GOLD_INGOT
           SLOT: 11
-          NAME: '&#00A4FCEarning Money'
+          NAME: '&#E8AC41Earning Money'
           LORE:
           - '&fTurn crops, ores and mob drops into money.'
           - '&fSpend it on gear, or on what others sell.'
@@ -1335,7 +1335,7 @@ GUIDE-MENU:
         RULES:
           MATERIAL: KNOWLEDGE_BOOK
           SLOT: 12
-          NAME: '&#00A4FCRules'
+          NAME: '&#E8AC41Rules'
           LORE:
           - '&fA short list that keeps things fair.'
           - '&fBreaking it can get you banned.'
@@ -1345,7 +1345,7 @@ GUIDE-MENU:
         LEADERBOARDS:
           MATERIAL: CLOCK
           SLOT: 13
-          NAME: '&#00A4FCTop Players'
+          NAME: '&#E8AC41Top Players'
           LORE:
           - '&fWho is the richest, who fights best?'
           - '&fSee where you stand.'
@@ -1355,7 +1355,7 @@ GUIDE-MENU:
         SHARDS:
           MATERIAL: AMETHYST_SHARD
           SLOT: 14
-          NAME: '&#00A4FCShards'
+          NAME: '&#E8AC41Shards'
           LORE:
           - '&fStay in the AFK area and shards come in.'
           - '&fThe shard shop trades them for its goods.'
@@ -1365,7 +1365,7 @@ GUIDE-MENU:
         SETTINGS:
           MATERIAL: GRAY_DYE
           SLOT: 15
-          NAME: '&#00A4FCSettings'
+          NAME: '&#E8AC41Settings'
           LORE:
           - '&fSwitch chat, notices and requests'
           - '&fon or off, just for yourself.'
@@ -1375,7 +1375,7 @@ GUIDE-MENU:
         RTP:
           MATERIAL: OAK_SAPLING
           SLOT: 16
-          NAME: '&#00A4FCRandom Teleport'
+          NAME: '&#E8AC41Random Teleport'
           LORE:
           - '&fLand somewhere wild, in the overworld,'
           - '&fthe nether or the end.'
@@ -1389,7 +1389,7 @@ GUIDE-MENU:
         START_HERE:
           MATERIAL: BOOK
           SLOT: 10
-          NAME: '&#00A4FCStart Here'
+          NAME: '&#E8AC41Start Here'
           LORE:
           - '&f1. Use &b/rtp &fto leave spawn.'
           - '&f2. Gather wood, food, and iron.'
@@ -1401,18 +1401,18 @@ GUIDE-MENU:
         MONEY:
           MATERIAL: GOLD_INGOT
           SLOT: 11
-          NAME: '&#00A4FCMake Money'
+          NAME: '&#E8AC41Make Money'
           LORE:
           - '&fSell blocks, ores, and drops with'
           - '&b/sell &for list items in'
           - '&b/auctionhouse&f.'
           - ''
-          - '&#00A4FCTip: &fKeep rare loot to trade.'
+          - '&#E8AC41Tip: &fKeep rare loot to trade.'
           COMMAND: sell
         HOMES:
           MATERIAL: RED_BED
           SLOT: 12
-          NAME: '&#00A4FCHomes'
+          NAME: '&#E8AC41Homes'
           LORE:
           - '&fUse &b/sethome <name> &fto save'
           - '&fimportant places.'
@@ -1422,7 +1422,7 @@ GUIDE-MENU:
         TEAMS:
           MATERIAL: IRON_HELMET
           SLOT: 13
-          NAME: '&#00A4FCTeams'
+          NAME: '&#E8AC41Teams'
           LORE:
           - '&fPlay with friends, share a base,'
           - '&fand manage team permissions.'
@@ -1432,12 +1432,12 @@ GUIDE-MENU:
         COMBAT:
           MATERIAL: DIAMOND_SWORD
           SLOT: 14
-          NAME: '&#00A4FCCombat Tips'
+          NAME: '&#E8AC41Combat Tips'
           LORE:
           - '&fDying is punishing because'
           - '&fkeepInventory is turned off.'
           - ''
-          - '&#00A4FCTip: &fAvoid risky fights'
+          - '&#E8AC41Tip: &fAvoid risky fights'
           - '&funtil you are geared.'
           CLICK-MESSAGE:
           - '&7You drop your items on death here, so gear up before taking big fights.'
@@ -1445,7 +1445,7 @@ GUIDE-MENU:
         SPAWN:
           MATERIAL: COMPASS
           SLOT: 15
-          NAME: '&#00A4FCSpawn'
+          NAME: '&#E8AC41Spawn'
           LORE:
           - '&fReturn to spawn when you need'
           - '&fshops, safety, or a reset.'
@@ -1455,7 +1455,7 @@ GUIDE-MENU:
         RTP_GUIDE:
           MATERIAL: OAK_SAPLING
           SLOT: 16
-          NAME: '&#00A4FCRTP Guide'
+          NAME: '&#E8AC41RTP Guide'
           LORE:
           - '&fUse RTP when spawn feels crowded'
           - '&for you need fresh land.'
@@ -1469,7 +1469,7 @@ GUIDE-MENU:
         SHOP:
           MATERIAL: EMERALD
           SLOT: 10
-          NAME: '&#00A4FCShop'
+          NAME: '&#E8AC41Shop'
           LORE:
           - '&fBuy useful items, blocks,'
           - '&fand starter gear.'
@@ -1479,7 +1479,7 @@ GUIDE-MENU:
         SELL:
           MATERIAL: CHEST
           SLOT: 11
-          NAME: '&#00A4FCSell'
+          NAME: '&#E8AC41Sell'
           LORE:
           - '&fTurn farmed or mined items'
           - '&finto quick money.'
@@ -1489,12 +1489,12 @@ GUIDE-MENU:
         TPA:
           MATERIAL: ENDER_PEARL
           SLOT: 12
-          NAME: '&#00A4FCTeleport Requests'
+          NAME: '&#E8AC41Teleport Requests'
           LORE:
           - '&fUse &b/tpa <player> &for'
           - '&b/tpahere <player>&f.'
           - ''
-          - '&#00A4FCTip: &fOnly teleport to'
+          - '&#E8AC41Tip: &fOnly teleport to'
           - '&fpeople you trust.'
           CLICK-MESSAGE:
           - '&7Use &f/tpa <player> &7to ask for a teleport to them.'
@@ -1502,7 +1502,7 @@ GUIDE-MENU:
         LEADERBOARDS_GUIDE:
           MATERIAL: CLOCK
           SLOT: 13
-          NAME: '&#00A4FCLeaderboards'
+          NAME: '&#E8AC41Leaderboards'
           LORE:
           - '&fCheck who is leading in'
           - '&fmoney, kills, and more.'
@@ -1512,7 +1512,7 @@ GUIDE-MENU:
         SETTINGS_GUIDE:
           MATERIAL: GRAY_DYE
           SLOT: 14
-          NAME: '&#00A4FCSettings'
+          NAME: '&#E8AC41Settings'
           LORE:
           - '&fToggle personal options like'
           - '&falerts and menu preferences.'
@@ -1522,7 +1522,7 @@ GUIDE-MENU:
         RULES_GUIDE:
           MATERIAL: KNOWLEDGE_BOOK
           SLOT: 15
-          NAME: '&#00A4FCRules'
+          NAME: '&#E8AC41Rules'
           LORE:
           - '&fRead the rules before grinding'
           - '&for trading with players.'
@@ -1532,7 +1532,7 @@ GUIDE-MENU:
         SOCIAL_GUIDE:
           MATERIAL: PINK_DYE
           SLOT: 16
-          NAME: '&#00A4FCSocial & Media'
+          NAME: '&#E8AC41Social & Media'
           LORE:
           - '&fOpen server links and check'
           - '&fmedia rank requirements.'
@@ -1547,29 +1547,29 @@ RULE-PAGES-MENU:
     RULE_1:
       MATERIAL: KNOWLEDGE_BOOK
       SLOT: 12
-      NAME: '&#00A4FCPlaying Fair'
+      NAME: '&#E8AC41Playing Fair'
       LORE:
-      - "&#00A4FC● &fPlay without cheats or hacked clients"
-      - "&#00A4FC● &fNo mods that show ores, players or health"
-      - "&#00A4FC● &fNo macros and no auto-clickers"
-      - "&#00A4FC● &fFound a bug? Report it, don't use it"
-      - "&#00A4FC● &fNo duplicated items"
-      - "&#00A4FC● &fNo sales for real money"
-      - "&#00A4FC● &fDon't look up the world seed"
-      - "&#00A4FC● &fOne person, one account"
+      - "&#E8AC41● &fPlay without cheats or hacked clients"
+      - "&#E8AC41● &fNo mods that show ores, players or health"
+      - "&#E8AC41● &fNo macros and no auto-clickers"
+      - "&#E8AC41● &fFound a bug? Report it, don't use it"
+      - "&#E8AC41● &fNo duplicated items"
+      - "&#E8AC41● &fNo sales for real money"
+      - "&#E8AC41● &fDon't look up the world seed"
+      - "&#E8AC41● &fOne person, one account"
     RULE_2:
       MATERIAL: KNOWLEDGE_BOOK
       SLOT: 14
-      NAME: '&#00A4FCGetting Along'
+      NAME: '&#E8AC41Getting Along'
       LORE:
-      - "&#00A4FC● &fBe kind, no insults and no hate"
-      - "&#00A4FC● &fNo threats, not even as a joke"
-      - "&#00A4FC● &fDon't flood the chat"
-      - "&#00A4FC● &fNo ads for other servers"
-      - "&#00A4FC● &fKeep private details of others private"
-      - "&#00A4FC● &fDon't pose as staff"
-      - "&#00A4FC● &fBanned? Appeal, don't switch accounts"
-      - "&#00A4FC● &fSaw a cheater? Tell us on Discord:"
+      - "&#E8AC41● &fBe kind, no insults and no hate"
+      - "&#E8AC41● &fNo threats, not even as a joke"
+      - "&#E8AC41● &fDon't flood the chat"
+      - "&#E8AC41● &fNo ads for other servers"
+      - "&#E8AC41● &fKeep private details of others private"
+      - "&#E8AC41● &fDon't pose as staff"
+      - "&#E8AC41● &fBanned? Appeal, don't switch accounts"
+      - "&#E8AC41● &fSaw a cheater? Tell us on Discord:"
       - '  &#F97603discord.gg/yourserver'
 AFK-PICKER-MENU:
   TITLE: '&8Pick an AFK Area'
@@ -1607,14 +1607,14 @@ SPAWN-PICKER-MENU:
   ANY-AREA-BUTTON:
     SLOT: 49
     MATERIAL: LIGHT_BLUE_GLAZED_TERRACOTTA
-    DISPLAY-NAME: '&#00A4FCSpawn'
+    DISPLAY-NAME: '&#E8AC41Spawn'
     LORE:
     - '&fPicks any spawn area for you'
   AREAS:
     '1':
       SLOT: 0
       MATERIAL: ITEM_FRAME
-      DISPLAY-NAME: '&#00A4FCSpawn #1'
+      DISPLAY-NAME: '&#E8AC41Spawn #1'
       LORE:
       - '&8{players}/200'
       - '&7Takes you to this'
@@ -1624,7 +1624,7 @@ SPAWN-PICKER-MENU:
     '2':
       SLOT: 1
       MATERIAL: ITEM_FRAME
-      DISPLAY-NAME: '&#00A4FCSpawn #2'
+      DISPLAY-NAME: '&#E8AC41Spawn #2'
       LORE:
       - '&8{players}/200'
       - '&7Takes you to this'

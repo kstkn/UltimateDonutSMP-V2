@@ -19,7 +19,7 @@ class ScoreboardStatLineToggleTest {
     private static final String KILLS_LINE = "&#FC0000 &fKills &#FC0000%economy_kills%      ";
     private static final String DEATHS_LINE = "&#F97603 &fDeaths &#F97603%economy_deaths%   ";
     private static final String PLAYTIME_LINE = "&#FCE300 &fPlaytime &#FCE300%economy_playtime%   ";
-    private static final String KEYALL_LINE = "&#00A4FC &fKeyall &#00A4FC%economy_keyall_countdown%";
+    private static final String KEYALL_LINE = "&#E8AC41 &fKeyall &#E8AC41%economy_keyall_countdown%";
     private static final String SHARD_CUBOID_LINE = "&fShards &#A303F9%economy_shard_cuboid_display%";
 
     private boolean hidden(String line, PlayerData data) throws Exception {

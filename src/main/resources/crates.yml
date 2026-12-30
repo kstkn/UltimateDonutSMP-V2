@@ -1,5 +1,5 @@
-# UltimateDonutSMP2 setup: Crate opening behavior and editable crate reward definitions.
-# UltimateDonutSMP2 setup: Keep indentation with spaces; reload with /crate reload when the setting supports reload.
+# BagelSMP setup: Crate opening behavior and editable crate reward definitions.
+# BagelSMP setup: Keep indentation with spaces; reload with /crate reload when the setting supports reload.
 
 SETTINGS:
   LIST-MENU:

@@ -1,4 +1,5 @@
 name: UltimateDonutSmp2
+prefix: BagelSMP
 version: ${project.version}
 main: com.bx.ultimateDonutSmp2.UltimateDonutSmp2
 api-version: "1.21"
@@ -689,7 +690,7 @@ commands:
     permission: ultimatedonutsmp2.command.servers
     permission-message: "&cYou do not have permission to use /servers."
   spawner:
-    description: Manage Donut-style spawners
+    description: Manage spawners
     usage: /spawner [give|info|panel|reload|remove|split]
     aliases:
     - spawners
@@ -721,7 +722,7 @@ commands:
     permission: ultimatedonutsmp2.command.amethysttool
     permission-message: "&cYou do not have permission to use /amethysttool."
   ultimatedonutsmp2:
-    description: UltimateDonutSmp2 admin command
+    description: BagelSMP admin command
     usage: /ultimatedonutsmp2 <reload|statswipe|optimize|setup|features|import>
     aliases:
     - uds
@@ -1033,7 +1034,7 @@ permissions:
     description: Trigger crate key-all rewards manually
     default: op
   ultimatedonutsmp2.admin.reload:
-    description: Reload all UltimateDonutSmp2 configuration files
+    description: Reload all BagelSMP configuration files
     default: op
   ultimatedonutsmp2.admin.statswipe:
     description: Open and execute Stats Wipe tools
@@ -1341,7 +1342,7 @@ permissions:
     default: true
 
   ultimatedonutsmp2.command.*:
-    description: Full access to all UltimateDonutSmp2 commands
+    description: Full access to all BagelSMP commands
     default: op
     children:
       ultimatedonutsmp2.command.team: true

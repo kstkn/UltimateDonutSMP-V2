@@ -296,7 +296,7 @@ public class SellStatsExporter {
         html.append("<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n");
         html.append("<meta charset=\"UTF-8\">\n");
         html.append("<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n");
-        html.append("<title>Shop Analytics — UltimateDonutSMP2</title>\n");
+        html.append("<title>Shop Analytics — BagelSMP</title>\n");
         html.append("<script src=\"https://cdn.jsdelivr.net/npm/chart.js\"></script>\n");
         html.append("<style>\n");
         html.append(":root {\n");
@@ -304,8 +304,8 @@ public class SellStatsExporter {
         html.append("  --card-bg: #111827;\n");
         html.append("  --box-bg: #1f2937;\n");
         html.append("  --border: #1e293b;\n");
-        html.append("  --primary: #3b82f6;\n");
-        html.append("  --accent-blue: #60a5fa;\n");
+        html.append("  --primary: #E8AC41;\n");
+        html.append("  --accent: #E8AC41;\n");
         html.append("  --green: #10b981;\n");
         html.append("  --red: #ef4444;\n");
         html.append("  --purple: #8b5cf6;\n");
@@ -318,7 +318,7 @@ public class SellStatsExporter {
 
         // Header styles
         html.append(".page-header { text-align: center; margin-bottom: 0.5rem; }\n");
-        html.append(".page-title { font-size: 2.25rem; font-weight: 800; color: #60a5fa; background: linear-gradient(135deg, #60a5fa 0%, #3b82f6 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; letter-spacing: -0.02em; }\n");
+        html.append(".page-title { font-size: 2.25rem; font-weight: 800; color: var(--accent); letter-spacing: -0.02em; }\n");
         html.append(".page-subtitle { color: var(--muted); font-size: 0.95rem; margin-top: 0.35rem; font-weight: 400; }\n");
 
         // KPI Top Grid

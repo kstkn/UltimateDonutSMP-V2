@@ -11,7 +11,7 @@ Redis.
 Comment at the top of the shipped file:
 
 ```text
-UltimateDonutSMP2 - Player Item Orders Configuration
+BagelSMP - Player Item Orders Configuration
 ```
 
 | | |
@@ -462,7 +462,7 @@ Each entry under `GUI` is keyed by a name you choose, and every entry accepts th
 | `BUTTONS` | `section` | — | Optional (4/9) | Options for buttons, listed below. |
 | `ITEMS_PER_PAGE` | `integer` | Any integer | Optional (4/9) | Items per page. |
 | `DONUT_PLUS_SLOTS` | `integer` | Any integer | Optional (1/9) | Donut plus slots. |
-| `PLUS_PAGE_SLOTS` | `integer` | Any integer | Optional (1/9) | Page 2 fills all five content rows with Donut++ locks (Design/Orders/Your Orders/Next Page). |
+| `PLUS_PAGE_SLOTS` | `integer` | Any integer | Optional (1/9) | Page 2 fills all five content rows with Bagel++ locks (Design/Orders/Your Orders/Next Page). |
 | `SHORT_ENTRIES` | `boolean` | `true`, `false` | Optional (1/9) | true shows the item with its normal name, the price each and how much was delivered. false adds when the order expires and names the enchantments one by one |
 | `VISIBLE_SLOTS` | `integer` | Any integer | Optional (1/9) | Visible slots. |
 
@@ -520,7 +520,7 @@ GUI:
     ITEMS_PER_PAGE: 45
     VISIBLE_SLOTS: 18
     DONUT_PLUS_SLOTS: 45
-    # Page 2 fills all five content rows with Donut++ locks (Design/Orders/Your Orders/Next Page).
+    # Page 2 fills all five content rows with Bagel++ locks (Design/Orders/Your Orders/Next Page).
     PLUS_PAGE_SLOTS: 45
     BUTTONS:
       NEW:

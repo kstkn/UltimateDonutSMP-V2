@@ -489,7 +489,7 @@ public class ServerInfoMenu extends BaseMenu {
                         new ButtonDefinition(
                                 10,
                                 Material.BOOK,
-                                "&#00A4FCStart here",
+                                "&#E8AC41Start here",
                                 List.of(
                                         "&f1. Use &b/rtp &fto leave spawn.",
                                         "&f2. Gather wood, food, and iron.",
@@ -504,48 +504,48 @@ public class ServerInfoMenu extends BaseMenu {
                         new ButtonDefinition(
                                 11,
                                 Material.GOLD_INGOT,
-                                "&#00A4FCMake " + moneyPlural,
+                                "&#E8AC41Make " + moneyPlural,
                                 List.of(
                                         "&fSell blocks, ores, and drops with",
                                         "&b/Sell &for list items in &b/auctionhouse&f.",
                                         "",
-                                        "&#00A4FCTip: &fkeep rare loot to trade."
+                                        "&#E8AC41Tip: &fkeep rare loot to trade."
                                 ),
                                 ButtonAction.command("sell")
                         ),
                         new ButtonDefinition(
                                 12,
                                 Material.RED_BED,
-                                "&#00A4FCHomes",
+                                "&#E8AC41Homes",
                                 List.of(
                                         "&fUse &b/sethome <name> &fto save",
                                         "&fImportant places.",
                                         "",
-                                        "&#00A4FCOpen: &f/home"
+                                        "&#E8AC41Open: &f/home"
                                 ),
                                 ButtonAction.command("home")
                         ),
                         new ButtonDefinition(
                                 13,
                                 Material.IRON_HELMET,
-                                "&#00A4FCTeams",
+                                "&#E8AC41Teams",
                                 List.of(
                                         "&fPlay with friends, share a base,",
                                         "&fAnd manage team permissions.",
                                         "",
-                                        "&#00A4FCOpen: &f/team"
+                                        "&#E8AC41Open: &f/team"
                                 ),
                                 ButtonAction.command("team")
                         ),
                         new ButtonDefinition(
                                 14,
                                 Material.DIAMOND_SWORD,
-                                "&#00A4FCCombat tips",
+                                "&#E8AC41Combat tips",
                                 List.of(
                                         "&fDying is punishing because",
                                         "&fKeepinventory is turned off.",
                                         "",
-                                        "&#00A4FCTip: &favoid risky fights",
+                                        "&#E8AC41Tip: &favoid risky fights",
                                         "&fUntil you are geared."
                                 ),
                                 ButtonAction.info(List.of(
@@ -556,24 +556,24 @@ public class ServerInfoMenu extends BaseMenu {
                         new ButtonDefinition(
                                 15,
                                 Material.COMPASS,
-                                "&#00A4FCSpawn",
+                                "&#E8AC41Spawn",
                                 List.of(
                                         "&fReturn to spawn when you need",
                                         "&fShops, safety, or a reset.",
                                         "",
-                                        "&#00A4FCCommand: &f/spawn"
+                                        "&#E8AC41Command: &f/spawn"
                                 ),
                                 ButtonAction.command("spawn")
                         ),
                         new ButtonDefinition(
                                 16,
                                 Material.OAK_SAPLING,
-                                "&#00A4FCRTP guide",
+                                "&#E8AC41RTP guide",
                                 List.of(
                                         "&fUse RTP when spawn feels crowded",
                                         "&fOr you need fresh land.",
                                         "",
-                                        "&#00A4FCCommand: &f/rtp"
+                                        "&#E8AC41Command: &f/rtp"
                                 ),
                                 ButtonAction.command("rtp")
                         )
@@ -591,36 +591,36 @@ public class ServerInfoMenu extends BaseMenu {
                         new ButtonDefinition(
                                 10,
                                 Material.EMERALD,
-                                "&#00A4FCShop",
+                                "&#E8AC41Shop",
                                 List.of(
                                         "&fBuy useful items, blocks,",
                                         "&fAnd starter gear.",
                                         "",
-                                        "&#00A4FCCommand: &f/shop"
+                                        "&#E8AC41Command: &f/shop"
                                 ),
                                 ButtonAction.command("shop")
                         ),
                         new ButtonDefinition(
                                 11,
                                 Material.CHEST,
-                                "&#00A4FCSell",
+                                "&#E8AC41Sell",
                                 List.of(
                                         "&fTurn farmed or mined items",
                                         LanguageManager.filledIn("&fInto quick {1}.", moneyPlural),
                                         "",
-                                        "&#00A4FCCommand: &f/sell"
+                                        "&#E8AC41Command: &f/sell"
                                 ),
                                 ButtonAction.command("sell")
                         ),
                         new ButtonDefinition(
                                 12,
                                 Material.ENDER_PEARL,
-                                "&#00A4FCTeleport requests",
+                                "&#E8AC41Teleport requests",
                                 List.of(
                                         "&fUse &b/tpa <player> &for",
                                         "&b/tpahere <player>&f.",
                                         "",
-                                        "&#00A4FCTip: &fonly teleport to",
+                                        "&#E8AC41Tip: &fonly teleport to",
                                         "&fPeople you trust."
                                 ),
                                 ButtonAction.info(List.of(
@@ -631,48 +631,48 @@ public class ServerInfoMenu extends BaseMenu {
                         new ButtonDefinition(
                                 13,
                                 Material.CLOCK,
-                                "&#00A4FCLeaderboards",
+                                "&#E8AC41Leaderboards",
                                 List.of(
                                         "&fCheck who is leading in",
                                         LanguageManager.filledIn("&f{1}, kills, and more.", moneyPlural),
                                         "",
-                                        "&#00A4FCCommand: &f/leaderboards"
+                                        "&#E8AC41Command: &f/leaderboards"
                                 ),
                                 ButtonAction.command("leaderboards")
                         ),
                         new ButtonDefinition(
                                 14,
                                 Material.GRAY_DYE,
-                                "&#00A4FCSettings",
+                                "&#E8AC41Settings",
                                 List.of(
                                         "&fToggle personal options like",
                                         "&fAlerts and menu preferences.",
                                         "",
-                                        "&#00A4FCCommand: &f/settings"
+                                        "&#E8AC41Command: &f/settings"
                                 ),
                                 ButtonAction.command("settings")
                         ),
                         new ButtonDefinition(
                                 15,
                                 Material.KNOWLEDGE_BOOK,
-                                "&#00A4FCRules",
+                                "&#E8AC41Rules",
                                 List.of(
                                         "&fRead the rules before grinding",
                                         "&fOr trading with players.",
                                         "",
-                                        "&#00A4FCCommand: &f/rules"
+                                        "&#E8AC41Command: &f/rules"
                                 ),
                                 ButtonAction.command("rules")
                         ),
                         new ButtonDefinition(
                                 16,
                                 Material.PINK_DYE,
-                                "&#00A4FCSocial & media",
+                                "&#E8AC41Social & media",
                                 List.of(
                                         "&fOpen server links and check",
                                         "&fMedia rank requirements.",
                                         "",
-                                        "&#00A4FCCommand: &f/media"
+                                        "&#E8AC41Command: &f/media"
                                 ),
                                 ButtonAction.command("media")
                         )

@@ -11,7 +11,7 @@ survival inventory is not affected by what happens inside the arena.
 Comment at the top of the shipped file:
 
 ```text
-UltimateDonutSMP2 - Free For All (FFA) Configuration
+BagelSMP - Free For All (FFA) Configuration
 ```
 
 | | |

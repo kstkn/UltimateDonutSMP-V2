@@ -350,7 +350,7 @@ public final class PauseScreenDatapack {
         supported.addProperty("max_format", 9999);
 
         JsonObject pack = new JsonObject();
-        pack.addProperty("description", "UltimateDonutSmp2 pause screen menu (generated)");
+        pack.addProperty("description", "BagelSMP pause screen menu (generated)");
         pack.addProperty("pack_format", packFormat);
         pack.addProperty("min_format", 1);
         pack.addProperty("max_format", 9999);
@@ -381,7 +381,7 @@ public final class PauseScreenDatapack {
     static JsonObject dialog(FileConfiguration dialogConfig) {
         JsonObject root = new JsonObject();
         root.addProperty("type", "minecraft:multi_action");
-        String title = dialogConfig.getString(DIALOG_PATH + ".TITLE", "UltimateDonutSmp V2");
+        String title = dialogConfig.getString(DIALOG_PATH + ".TITLE", "BagelSMP");
         root.add("title", text(title));
         String externalTitle = dialogConfig.getString(DIALOG_PATH + ".EXTERNAL-TITLE", title);
         if (externalTitle != null && !externalTitle.isBlank()) {

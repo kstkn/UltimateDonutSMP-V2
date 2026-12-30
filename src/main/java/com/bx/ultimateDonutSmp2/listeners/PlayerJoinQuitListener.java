@@ -263,7 +263,7 @@ public class PlayerJoinQuitListener implements Listener {
                         String currentVer = plugin.getDescription().getVersion();
                         String latestVer = plugin.getUpdateManager().getLatestVersion();
                         player.sendMessage(ColorUtils.colorize("&8&m--------------------------------------------------", player));
-                        player.sendMessage(ColorUtils.colorize("&9&lUltimateDonutSmp2 &7» &c&lA new update is available!", player));
+                        player.sendMessage(ColorUtils.colorize("&#E8AC41&lBagelSMP &7» &c&lA new update is available!", player));
                         player.sendMessage(ColorUtils.colorize("&7Current version: &c" + currentVer + " &8| &7Latest version: &a" + latestVer, player));
                         player.sendMessage(ColorUtils.colorize("&cPlease download the update from the official repository:", player));
                         player.sendMessage(ColorUtils.colorize("&bhttps://github.com/BeestoXd/UltimateDonutSMP-V2", player));

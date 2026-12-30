@@ -1075,7 +1075,7 @@ public class ScoreboardManager {
                 ? plugin.getPvpManager().getScoreboardTitles()
                 : settings.layout(styleOf(player)).titles();
         if (titles.isEmpty()) {
-            return ColorUtils.colorize("&#00A4FC&lYour Server", player);
+            return ColorUtils.colorize("&#E8AC41&lBagelSMP", player);
         }
         SidebarValues values = snapshotSidebar(player, settings);
         return ColorUtils.colorizePreservingShadows(

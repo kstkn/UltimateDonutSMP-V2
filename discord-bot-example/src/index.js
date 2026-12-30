@@ -56,7 +56,7 @@ client.on(Events.InteractionCreate, async interaction => {
     }
   } catch (error) {
     console.error(error);
-    const message = 'Failed to read the UltimateDonutSmp2 database.';
+    const message = 'Failed to read the BagelSMP database.';
     if (interaction.deferred || interaction.replied) {
       await interaction.editReply({ content: message, embeds: [] });
     } else {

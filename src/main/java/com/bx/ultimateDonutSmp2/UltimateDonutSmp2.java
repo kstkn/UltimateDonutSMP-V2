@@ -204,7 +204,7 @@ public final class UltimateDonutSmp2 extends JavaPlugin {
         if (!databaseManager.isReady()) {
             // Everything past this point reads or writes the database. Carrying on would only
             // bury the real cause, logged just above, under an unrelated error from a manager.
-            getLogger().severe("UltimateDonutSmp2 is disabling itself because its database could not be opened."
+            getLogger().severe("BagelSMP is disabling itself because its database could not be opened."
                     + " Fix database.yml as described above and restart the server.");
             getServer().getPluginManager().disablePlugin(this);
             return;
@@ -419,7 +419,7 @@ public final class UltimateDonutSmp2 extends JavaPlugin {
         startupJoinWarmup.start();
         movementChunkWarmup = new MovementChunkWarmup(this);
 
-        getLogger().info("UltimateDonutSmp2 enabled successfully.");
+        getLogger().info("BagelSMP enabled successfully.");
         if (tpaManager != null) {
             tpaManager.startTpautoReminder();
         }
@@ -490,7 +490,7 @@ public final class UltimateDonutSmp2 extends JavaPlugin {
         }
         shutDown(databaseManager, part -> part.close());
         getServer().getServicesManager().unregisterAll(this);
-        getLogger().info("UltimateDonutSmp2 disabled.");
+        getLogger().info("BagelSMP disabled.");
     }
 
     // ── Startup Banner ─────────────────────────────────────────────────────────
@@ -500,19 +500,12 @@ public final class UltimateDonutSmp2 extends JavaPlugin {
         String v = getDescription().getVersion();
 
         console.sendMessage("");
-        console.sendMessage("§6§l  ██╗   ██╗██╗  ████████╗██╗███╗   ███╗ █████╗ ████████╗███████╗");
-        console.sendMessage("§6§l  ██║   ██║██║  ╚══██╔══╝██║████╗ ████║██╔══██╗╚══██╔══╝██╔════╝");
-        console.sendMessage("§6§l  ██║   ██║██║     ██║   ██║██╔████╔██║███████║   ██║   █████╗  ");
-        console.sendMessage("§6§l  ██║   ██║██║     ██║   ██║██║╚██╔╝██║██╔══██║   ██║   ██╔══╝  ");
-        console.sendMessage("§6§l  ╚██████╔╝███████╗██║   ██║██║ ╚═╝ ██║██║  ██║   ██║   ███████╗");
-        console.sendMessage("§6§l   ╚═════╝ ╚══════╝╚═╝   ╚═╝╚═╝     ╚═╝╚═╝  ╚═╝   ╚═╝   ╚══════╝");
-        console.sendMessage("");
-        console.sendMessage("§e§l  ██████╗  ██████╗ ███╗   ██╗██╗   ██╗████████╗    ███████╗███╗   ███╗██████╗     ██╗   ██╗██████╗ ");
-        console.sendMessage("§e§l  ██╔══██╗██╔═══██╗████╗  ██║██║   ██║╚══██╔══╝    ██╔════╝████╗ ████║██╔══██╗    ██║   ██║╚════██╗");
-        console.sendMessage("§e§l  ██║  ██║██║   ██║██╔██╗ ██║██║   ██║   ██║       ███████╗██╔████╔██║██████╔╝    ██║   ██║ █████╔╝");
-        console.sendMessage("§e§l  ██║  ██║██║   ██║██║╚██╗██║██║   ██║   ██║       ╚════██║██║╚██╔╝██║██╔═══╝     ╚██╗ ██╔╝██╔═══╝ ");
-        console.sendMessage("§e§l  ██████╔╝╚██████╔╝██║ ╚████║╚██████╔╝   ██║       ███████║██║ ╚═╝ ██║██║          ╚████╔╝ ███████╗");
-        console.sendMessage("§e§l  ╚═════╝  ╚═════╝ ╚═╝  ╚═══╝ ╚═════╝    ╚═╝       ╚══════╝╚═╝     ╚═╝╚═╝           ╚═══╝  ╚══════╝");
+        console.sendMessage("§6§l                ██████╗  █████╗  ██████╗ ███████╗██╗     ███████╗███╗   ███╗██████╗");
+        console.sendMessage("§6§l                ██╔══██╗██╔══██╗██╔════╝ ██╔════╝██║     ██╔════╝████╗ ████║██╔══██╗");
+        console.sendMessage("§6§l                ██████╔╝███████║██║  ███╗█████╗  ██║     ███████╗██╔████╔██║██████╔╝");
+        console.sendMessage("§6§l                ██╔══██╗██╔══██║██║   ██║██╔══╝  ██║     ╚════██║██║╚██╔╝██║██╔═══╝");
+        console.sendMessage("§6§l                ██████╔╝██║  ██║╚██████╔╝███████╗███████╗███████║██║ ╚═╝ ██║██║");
+        console.sendMessage("§6§l                ╚═════╝ ╚═╝  ╚═╝ ╚═════╝ ╚══════╝╚══════╝╚══════╝╚═╝     ╚═╝╚═╝");
         console.sendMessage("");
         console.sendMessage("§8  ═════════════════════════════════════════════════════════════════════════════════════════════════");
         console.sendMessage("§7                                  §fMade by §b§lbeestoxd §8| §fversion §a§l" + v);
@@ -541,9 +534,9 @@ public final class UltimateDonutSmp2 extends JavaPlugin {
         }
 
         getLogger().severe("====================================================");
-        getLogger().severe("[UltimateDonutSmp2] ERROR: PlaceholderAPI is required to run this plugin!");
-        getLogger().severe("[UltimateDonutSmp2] Please install PlaceholderAPI and restart your server.");
-        getLogger().severe("[UltimateDonutSmp2] Disabling plugin...");
+        getLogger().severe("[BagelSMP] ERROR: PlaceholderAPI is required to run this plugin!");
+        getLogger().severe("[BagelSMP] Please install PlaceholderAPI and restart your server.");
+        getLogger().severe("[BagelSMP] Disabling plugin...");
         getLogger().severe("====================================================");
         return false;
     }
@@ -1045,9 +1038,9 @@ public final class UltimateDonutSmp2 extends JavaPlugin {
     private boolean checkProtocolLibInstalled() {
         if (!getServer().getPluginManager().isPluginEnabled("ProtocolLib")) {
             getLogger().severe("====================================================");
-            getLogger().severe("[UltimateDonutSmp2] ERROR: ProtocolLib is required to run this plugin!");
-            getLogger().severe("[UltimateDonutSmp2] Please install ProtocolLib and restart your server.");
-            getLogger().severe("[UltimateDonutSmp2] Disabling plugin...");
+            getLogger().severe("[BagelSMP] ERROR: ProtocolLib is required to run this plugin!");
+            getLogger().severe("[BagelSMP] Please install ProtocolLib and restart your server.");
+            getLogger().severe("[BagelSMP] Disabling plugin...");
             getLogger().severe("====================================================");
             return false;
         }

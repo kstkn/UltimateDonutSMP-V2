@@ -14,7 +14,7 @@ The setup of a whole network, step by step: [Cross-server & proxy](Cross-Server-
 Comment at the top of the shipped file:
 
 ```text
-UltimateDonutSMP2 - Cross-Server Network System Configuration
+BagelSMP - Cross-Server Network System Configuration
 ```
 
 | | |

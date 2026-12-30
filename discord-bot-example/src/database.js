@@ -105,7 +105,7 @@ function assertReadableSqliteFile(databasePath, configuredPath) {
       [
         `SQLite database file was not found: ${databasePath}`,
         `SQLITE_FILE is currently set to: ${configuredPath}`,
-        'Point SQLITE_FILE to the real UltimateDonutSmp2 database, usually plugins/UltimateDonutSmp2/data/data.db, or copy that data.db file into this bot project.'
+        'Point SQLITE_FILE to the real BagelSMP database, usually plugins/UltimateDonutSmp2/data/data.db, or copy that data.db file into this bot project.'
       ].join('\n')
     );
   }

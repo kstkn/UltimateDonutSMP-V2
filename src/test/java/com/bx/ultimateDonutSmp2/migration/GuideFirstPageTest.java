@@ -55,7 +55,7 @@ class GuideFirstPageTest {
     @Test
     void changesAtTheTopMoveToPageOne() throws Exception {
         replace("  TITLE: '&8Server Guide'", "  TITLE: '&8Welcome'");
-        replace("      NAME: '&#00A4FCYour Server'", "      NAME: '&eMy Server' # our name");
+        replace("      NAME: '&#E8AC41BagelSMP'", "      NAME: '&eMy Server' # our name");
         replace("      SLOT: 12", "      SLOT: 3");
 
         assertTrue(tidy());

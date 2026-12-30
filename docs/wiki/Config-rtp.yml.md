@@ -12,7 +12,7 @@ modify behaviour per rank: `ultimatedonutsmp2.rtp.cooldown.<seconds>` shortens t
 Comment at the top of the shipped file:
 
 ```text
-UltimateDonutSMP2 - Random Teleport (RTP) Configuration
+BagelSMP - Random Teleport (RTP) Configuration
 ```
 
 | | |

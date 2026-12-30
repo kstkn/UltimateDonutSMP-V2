@@ -1,5 +1,5 @@
 # ==============================================================================
-# UltimateDonutSMP2 - Auction House Configuration
+# BagelSMP - Auction House Configuration
 # ==============================================================================
 
 # General Auction House settings
@@ -176,7 +176,7 @@ BOTS:
   MAX_DURATION_HOURS: 48
   # List of bot names displayed as sellers
   BOT_NAMES:
-    - "DonutBot"
+    - "BagelBot"
     - "AuctionBot"
     - "ShopKeeper"
   # Items that bots can list on the Auction House

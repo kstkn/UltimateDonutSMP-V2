@@ -304,7 +304,7 @@ public final class PlayerSettingsMenu extends BaseMenu {
                     !data.isFollowAlertsEnabled(), data::setFollowAlertsEnabled);
             case "EXPLOSION_SOUNDS" -> toggle(player, "Explosion Sounds",
                     !data.isExplosionSoundsEnabled(), data::setExplosionSoundsEnabled);
-            case "DISPLAY_DONUT_PLUS" -> toggle(player, "Display Donut+",
+            case "DISPLAY_DONUT_PLUS" -> toggle(player, "Display Bagel+",
                     !data.isDisplayDonutPlusEnabled(), data::setDisplayDonutPlusEnabled);
             case "NIGHT_VISION" -> {
                 boolean enabled = com.bx.ultimateDonutSmp2.utils.NightVisionUtils.toggle(plugin, player);

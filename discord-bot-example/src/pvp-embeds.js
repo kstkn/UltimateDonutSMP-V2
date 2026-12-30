@@ -48,7 +48,7 @@ export function createCompetitiveStatsEmbed(stats, record, requestedBy) {
         inline: false
       }
     )
-    .setFooter({ text: 'UltimateDonutSmp2 ranked stats' })
+    .setFooter({ text: 'BagelSMP ranked stats' })
     .setTimestamp();
 }
 
@@ -67,7 +67,7 @@ export function createTierLeaderboardEmbed(typeKey, entries, requestedBy) {
     .setTitle(`:trophy: Top ${type.label}`)
     .setDescription(lines.join('\n'))
     .setThumbnail(skinBustUrl(top.uuid))
-    .setFooter({ text: `UltimateDonutSmp2 leaderboards · requested by ${requestedBy}` })
+    .setFooter({ text: `BagelSMP leaderboards · requested by ${requestedBy}` })
     .setTimestamp();
 }
 

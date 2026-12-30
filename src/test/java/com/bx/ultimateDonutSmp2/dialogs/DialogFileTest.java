@@ -208,7 +208,7 @@ class DialogFileTest {
     @Test
     void settingsDialogMatchesTheReferenceCategoryLayout() {
         assertEquals("Settings", dialog.getString("SETTINGS-SCREEN.TITLE"));
-        assertEquals("&7What would you like to set up in UltimateDonutSMP V2?",
+        assertEquals("&7What would you like to set up in BagelSMP?",
                 dialog.getString("SETTINGS-SCREEN.TEXT"));
         assertEquals(2, dialog.getInt("SETTINGS-SCREEN.OVERVIEW-COLUMNS"));
         assertEquals("Settings - %category%", dialog.getString("SETTINGS-SCREEN.CATEGORY-TITLE"));
@@ -275,7 +275,7 @@ class DialogFileTest {
                 "Fast Crystals"
         ), buttonNames("gameplay"));
         assertEquals(List.of(
-                "Display Donut+",
+                "Display Bagel+",
                 "Money Nametags",
                 "Randomized Coords",
                 "Totem Effects",
@@ -352,11 +352,7 @@ class DialogFileTest {
     void settingsDialogTextMentionsPluginName() {
         String text = dialog.getString("SETTINGS-SCREEN.TEXT");
         assertNotNull(text);
-        assertTrue(
-                text.contains("UltimateDonutSMP V2")
-                        || text.contains("UltimateDonutSmp V2")
-                        || text.contains("Donut SMP")
-        );
+        assertTrue(text.contains("BagelSMP"));
         assertFalse(text.contains("Economy SMP"));
     }
 

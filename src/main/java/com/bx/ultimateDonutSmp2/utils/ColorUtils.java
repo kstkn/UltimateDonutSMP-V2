@@ -612,7 +612,7 @@ public class ColorUtils {
         String result = decodeUnicodeEscapes(text);
         // Fix known translation/spelling typos from old configs
         result = result.replace("PEARH", "PEARL").replace("pearh", "pearl").replace("Pearh", "Pearl");
-        result = result.replace("DONT+", "DONUT+").replace("dont+", "donut+").replace("Dont+", "Donut+");
+        result = result.replace("DONT+", "BAGEL+").replace("dont+", "donut+").replace("Dont+", "Bagel+");
         result = result.replace("RANDOMIVED", "RANDOMIZED").replace("randomived", "randomized").replace("Randomived", "Randomized");
         result = result.replace("MDWVST", "MESSAGES").replace("mdwvst", "messages").replace("Mdwvst", "Messages");
         result = result.replace("MWVST", "MESSAGES").replace("mwvst", "messages").replace("Mwvst", "Messages");

@@ -17,7 +17,7 @@ every online player.
 Comment at the top of the shipped file:
 
 ```text
-UltimateDonutSMP2 - Scoreboard Configuration
+BagelSMP - Scoreboard Configuration
 ```
 
 | | |
@@ -47,7 +47,7 @@ UltimateDonutSMP2 - Scoreboard Configuration
 | `SCOREBOARD.ICON-COLUMN-WIDTH` | `integer` | Any integer | `10` | Column width in pixels for icon alignment padding |
 | `SCOREBOARD.TITLE` | `list` | A list of values | _list of 1 item_ | Fallback used by both styles for anything they leave unset. |
 | `SCOREBOARD.LINES` | `list` | A list of values | _list of 14 items_ | The lines list. |
-| `SCOREBOARD.TEAM-LINE` | `string` | Any text | `&#00A4FC🪓 &7Team &f%economy_team%` | Team line. |
+| `SCOREBOARD.TEAM-LINE` | `string` | Any text | `&#E8AC41🪓 &7Team &f%economy_team%` | Team line. |
 | `SCOREBOARD.BOOSTER-LINE` | `string` | Any text | `&#A303F9⚡ &7Booster ends in &f%economy_booster_countdown%` | Booster line. |
 | `SCOREBOARD.CUBOID-LINE` | `string` | Any text | `&#A303F9⌛ &7Next shard &f%economy_shard_cuboid_display%` | Cuboid line. |
 
@@ -56,7 +56,7 @@ UltimateDonutSMP2 - Scoreboard Configuration
 
 ```yaml
 TITLE:
-  - '&#00A4FC&lYour Server'
+  - '&#E8AC41&lBagelSMP'
 ```
 
 </details>
@@ -75,7 +75,7 @@ LINES:
   - '&#F97603☠ &7Deaths &f%economy_deaths%'
   - '&#FCE300⌚ &7Played &f%economy_playtime%'
   - ''
-  - '&#00A4FC⌛ &7Next key-all &f%economy_keyall_countdown%'
+  - '&#E8AC41⌛ &7Next key-all &f%economy_keyall_countdown%'
   - '{shard_cuboid}'
   - '{shard_booster}'
   - ''
@@ -94,7 +94,7 @@ Labelled layout: your server name over one line per statistic. Give TITLE more t
 | :--- | :--- | :--- | :--- | :--- |
 | `SCOREBOARD.LABELED.TITLE` | `list` | A list of values | _list of 1 item_ | Title text. Supports `&` colours and `&#RRGGBB` hex. |
 | `SCOREBOARD.LABELED.LINES` | `list` | A list of values | _list of 14 items_ | The lines list. |
-| `SCOREBOARD.LABELED.TEAM-LINE` | `string` | Any text | `&#00A4FC🪓 &7Team &f%economy_team%` | Team line. |
+| `SCOREBOARD.LABELED.TEAM-LINE` | `string` | Any text | `&#E8AC41🪓 &7Team &f%economy_team%` | Team line. |
 | `SCOREBOARD.LABELED.BOOSTER-LINE` | `string` | Any text | `&#A303F9⚡ &7Booster ends in &f%economy_booster_countdown%` | Booster line. |
 | `SCOREBOARD.LABELED.CUBOID-LINE` | `string` | Any text | `&#A303F9⌛ &7Next shard &f%economy_shard_cuboid_display%` | Cuboid line. |
 
@@ -103,7 +103,7 @@ Labelled layout: your server name over one line per statistic. Give TITLE more t
 
 ```yaml
 TITLE:
-  - '&#00A4FC&lYour Server'
+  - '&#E8AC41&lBagelSMP'
 ```
 
 </details>
@@ -122,7 +122,7 @@ LINES:
   - '&#F97603☠ &7Deaths &f%economy_deaths%'
   - '&#FCE300⌚ &7Played &f%economy_playtime%'
   - ''
-  - '&#00A4FC⌛ &7Next key-all &f%economy_keyall_countdown%'
+  - '&#E8AC41⌛ &7Next key-all &f%economy_keyall_countdown%'
   - '{shard_cuboid}'
   - '{shard_booster}'
   - ''
@@ -205,7 +205,7 @@ SCOREBOARD:
   # line to animate it.
   LABELED:
     TITLE:
-      - '&#00A4FC&lYour Server'
+      - '&#E8AC41&lBagelSMP'
     LINES:
       - ''
       - '&#00FC00$ &7Balance &f%economy_nicestMoney%'
@@ -216,12 +216,12 @@ SCOREBOARD:
       - '&#F97603☠ &7Deaths &f%economy_deaths%'
       - '&#FCE300⌚ &7Played &f%economy_playtime%'
       - ''
-      - '&#00A4FC⌛ &7Next key-all &f%economy_keyall_countdown%'
+      - '&#E8AC41⌛ &7Next key-all &f%economy_keyall_countdown%'
       - '{shard_cuboid}'
       - '{shard_booster}'
       - ''
       - '&7Ping &#0069D6%economy_ping%ms'
-    TEAM-LINE: '&#00A4FC🪓 &7Team &f%economy_team%'
+    TEAM-LINE: '&#E8AC41🪓 &7Team &f%economy_team%'
     BOOSTER-LINE: '&#A303F9⚡ &7Booster ends in &f%economy_booster_countdown%'
 # ... section continues, see the file on disk for the full block
 ```

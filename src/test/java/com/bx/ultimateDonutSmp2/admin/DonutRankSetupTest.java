@@ -18,12 +18,13 @@ class DonutRankSetupTest {
         DonutRankSetup.Rank plusPlus = DonutRankSetup.rank("donutplusplus");
         DonutRankSetup.Rank top = DonutRankSetup.rank("donutplusplusplus");
         assertTrue(plus.permissions().contains("ultimatedonutsmp2.donutplus"));
-        assertTrue(plus.prefix().startsWith("<#00A4FC>+"));
+        assertTrue(plus.prefix().startsWith("<#E8AC41>+"));
         assertFalse(plus.prefix().toLowerCase().contains("donut"));
-        assertEquals("<#00A4FC>++ ", plusPlus.prefix());
-        assertEquals("<#00A4FC>+++ ", top.prefix());
-        assertTrue(DonutRankSetup.isBuiltInBadgePrefix("<#00A4FC>+++ "));
-        assertTrue(DonutRankSetup.isBuiltInBadgePrefix("&fDonut&#00A4FC+"));
+        assertEquals("<#E8AC41>++ ", plusPlus.prefix());
+        assertEquals("<#E8AC41>+++ ", top.prefix());
+        assertTrue(DonutRankSetup.isBuiltInBadgePrefix("<#E8AC41>+++ "));
+        assertTrue(DonutRankSetup.isBuiltInBadgePrefix("&fBagel&#E8AC41+"));
+        assertTrue(DonutRankSetup.isBuiltInBadgePrefix("&fDonut&#00A4FC+"), "badges from before the rebrand");
         assertFalse(DonutRankSetup.isBuiltInBadgePrefix("&cAdmin"));
         assertEquals("donutplus", plusPlus.parent());
         assertEquals("donutplusplus", top.parent());
@@ -34,7 +35,7 @@ class DonutRankSetupTest {
         assertNull(DonutRankSetup.normalizeGroup("default"));
         assertNull(DonutRankSetup.normalizeGroup("bad name"));
         assertEquals("&cAdmin ", DonutRankSetup.prefixWithSpace(" &cAdmin"));
-        assertEquals("<#00A4FC>+ ", DonutRankSetup.prefixWithSpace("<#00A4FC>+ "));
+        assertEquals("<#E8AC41>+ ", DonutRankSetup.prefixWithSpace("<#E8AC41>+ "));
     }
 
     @Test
@@ -67,5 +68,9 @@ class DonutRankSetupTest {
         assertFalse(removed.contains(DonutRankSetup.SCOREBOARD_LINE));
         assertTrue(removed.contains("%prefix% already here"));
         assertNull(DonutRankSetup.removeScoreboardRankLine(removed));
+
+        String beforeRebrand = updated.replace("&#E8AC41★", "&#00A4FC★");
+        assertTrue(DonutRankSetup.hasScoreboardRankLine(beforeRebrand));
+        assertFalse(DonutRankSetup.removeScoreboardRankLine(beforeRebrand).contains("%luckperms_prefix%"));
     }
 }

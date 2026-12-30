@@ -27,7 +27,7 @@ public final class MainDialog extends DialogScreen {
     public boolean open(Player player) {
         Map<String, String> tokens = DialogConfig.tokens("player", player.getName());
         DialogFactory.Screen screen = screen(player)
-                .title(config.string(PATH + ".TITLE", "UltimateDonutSmp V2", tokens))
+                .title(config.string(PATH + ".TITLE", "BagelSMP", tokens))
                 .externalTitle(config.string(PATH + ".EXTERNAL-TITLE", null, tokens))
                 .canCloseWithEscape(config.bool(PATH + ".CAN-CLOSE-WITH-ESCAPE", true))
                 .pause(config.bool(PATH + ".PAUSE", false))

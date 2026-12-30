@@ -103,7 +103,7 @@ class PauseScreenDatapackTest {
         assertEquals("minecraft:multi_action", dialog.get("type").getAsString());
         assertNotNull(dialog.get("title"), "a dialog with no title does not load");
         assertNotNull(dialog.get("external_title"), "external_title is used for the pause screen button label");
-        assertEquals("UltimateDonutSmp V2", dialog.getAsJsonObject("external_title").get("text").getAsString());
+        assertEquals("BagelSMP", dialog.getAsJsonObject("external_title").get("text").getAsString());
         assertTrue(dialog.get("columns").getAsInt() >= 1);
         assertTrue(dialog.getAsJsonArray("actions").size() > 0);
     }

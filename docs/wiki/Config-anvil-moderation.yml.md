@@ -12,7 +12,7 @@ alone unless you are deliberately clearing someone's history.
 Comment at the top of the shipped file:
 
 ```text
-UltimateDonutSMP2 - Anvil Moderation Configuration
+BagelSMP - Anvil Moderation Configuration
 ```
 
 | | |

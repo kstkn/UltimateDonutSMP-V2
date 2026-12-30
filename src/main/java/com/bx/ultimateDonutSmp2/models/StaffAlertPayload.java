@@ -79,7 +79,7 @@ public record StaffAlertPayload(
 
         StringWriter writer = new StringWriter();
         try {
-            properties.store(writer, "UltimateDonutSmp2 network staff alert payload");
+            properties.store(writer, "BagelSMP network staff alert payload");
         } catch (IOException ignored) {
         }
         return writer.toString();

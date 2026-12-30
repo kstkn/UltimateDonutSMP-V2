@@ -249,7 +249,7 @@ public class EconomyExpansion extends PlaceholderExpansion {
                 if (offlinePlayer == null || !offlinePlayer.isOnline()) yield "";
                 org.bukkit.entity.Player p = offlinePlayer.getPlayer();
                 if (p != null && data.isDisplayDonutPlusEnabled() && (PermissionUtils.hasExact(p, "ultimatedonutsmp2.donutplus") || PermissionUtils.hasExact(p, "donutplus"))) {
-                    yield "&e&lDonut+ &r";
+                    yield "&#E8AC41&lBagel+ &r";
                 }
                 yield "";
             }

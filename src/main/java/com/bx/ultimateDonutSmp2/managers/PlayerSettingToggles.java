@@ -243,7 +243,7 @@ public final class PlayerSettingToggles {
                 PlayerData::isCombatTimerEnabled, PlayerData::setCombatTimerEnabled);
 
         // Visuals — Design/Dialog API/Settings/Visuals
-        addFlag("displaydonutplus", "Display Donut+",
+        addFlag("displaydonutplus", "Display Bagel+",
                 PlayerData::isDisplayDonutPlusEnabled, PlayerData::setDisplayDonutPlusEnabled);
         addFlag("moneynametags", "Money Nametags",
                 PlayerData::isMoneyNametagsEnabled, PlayerData::setMoneyNametagsEnabled,

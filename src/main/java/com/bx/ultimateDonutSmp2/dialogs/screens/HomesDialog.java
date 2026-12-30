@@ -149,17 +149,17 @@ public final class HomesDialog extends DialogScreen {
     public static String defaultLockedTooltipForSlot(int index, int[] tiers) {
         if (tiers != null && tiers.length >= 4) {
             if (index < tiers[1]) {
-                return "More homes come with Donut&#00A4FC+";
+                return "More homes come with Bagel&#E8AC41+";
             } else if (index < tiers[2]) {
-                return "More homes come with Donut&#00A4FC++";
+                return "More homes come with Bagel&#E8AC41++";
             } else {
-                return "More homes come with Donut&#00A4FC+++";
+                return "More homes come with Bagel&#E8AC41+++";
             }
         }
         if (tiers != null && tiers.length >= 3 && index >= tiers[1]) {
-            return "More homes come with Donut&#00A4FC++";
+            return "More homes come with Bagel&#E8AC41++";
         }
-        return "More homes come with Donut&#00A4FC+";
+        return "More homes come with Bagel&#E8AC41+";
     }
 
     String lockedTooltip(int index, int[] tiers, Map<String, String> tokens) {

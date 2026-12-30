@@ -91,7 +91,7 @@ public class DiscordWebhookManager {
 
         String payload = buildPayload(
                 applyPlaceholders(message.getString("TITLE", key), placeholders),
-                parseColor(message.getString("COLOR", "#00A4FC")),
+                parseColor(message.getString("COLOR", "#E8AC41")),
                 applyPlaceholders(description, placeholders),
                 applyPlaceholders(message.getString("AUTHOR-LINE", ""), placeholders),
                 applyPlaceholders(message.getString("AUTHOR_ICON", ""), placeholders),
@@ -272,7 +272,7 @@ public class DiscordWebhookManager {
 
     private int parseColor(String input) {
         if (input == null || input.isBlank()) {
-            return 0x00A4FC;
+            return 0xE8AC41;
         }
 
         String normalized = input.trim();
@@ -282,7 +282,7 @@ public class DiscordWebhookManager {
         try {
             return Integer.parseInt(normalized, 16);
         } catch (NumberFormatException ignored) {
-            return 0x00A4FC;
+            return 0xE8AC41;
         }
     }
 

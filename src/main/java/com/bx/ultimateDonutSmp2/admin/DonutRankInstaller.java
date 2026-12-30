@@ -162,7 +162,7 @@ public final class DonutRankInstaller {
         }
         String formatted = DonutRankSetup.prefixWithSpace(prefix);
         if (formatted == null) {
-            throw new IllegalArgumentException("Type a prefix. Example: &cAdmin or <#00A4FC>+");
+            throw new IllegalArgumentException("Type a prefix. Example: &cAdmin or <#E8AC41>+");
         }
         LuckPerms luckPerms = LuckPermsProvider.get();
         Group loaded = luckPerms.getGroupManager().getGroup(group);

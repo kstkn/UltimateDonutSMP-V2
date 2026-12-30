@@ -143,7 +143,7 @@ class ColorUtilsTest {
         // The sidebar hands finished text straight to the team prefix, so a second pass over an
         // already-colorized line has to be a no-op.
         String[] lines = {
-                "&#00A4FC §fTeam &#00A4FCAlpha     ",
+                "&#E8AC41 §fTeam &#E8AC41Alpha     ",
                 "&f&lBALANCE: &a1,234",
                 "&7ᴘɪɴɢ: &f25ms",
                 "<#FF0000>Kills</#0000FF> &710",

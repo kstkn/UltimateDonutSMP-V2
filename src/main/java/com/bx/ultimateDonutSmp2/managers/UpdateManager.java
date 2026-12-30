@@ -48,10 +48,10 @@ public class UpdateManager {
                             this.updateAvailable = isNewerVersion(currentVersion, latestVersion);
 
                             if (this.updateAvailable) {
-                                Bukkit.getConsoleSender().sendMessage(ColorUtils.colorize("&c[UltimateDonutSmp2] A new update is available: " + latestVersion + " (Current version: " + currentVersion + ")"));
-                                Bukkit.getConsoleSender().sendMessage(ColorUtils.colorize("&c[UltimateDonutSmp2] Please download the latest version from: https://github.com/BeestoXd/UltimateDonutSMP-V2"));
+                                Bukkit.getConsoleSender().sendMessage(ColorUtils.colorize("&c[BagelSMP] A new update is available: " + latestVersion + " (Current version: " + currentVersion + ")"));
+                                Bukkit.getConsoleSender().sendMessage(ColorUtils.colorize("&c[BagelSMP] Please download the latest version from: https://github.com/BeestoXd/UltimateDonutSMP-V2"));
                             } else {
-                                plugin.getLogger().info("You are running the latest version of UltimateDonutSmp2 (" + currentVersion + ").");
+                                plugin.getLogger().info("You are running the latest version of BagelSMP (" + currentVersion + ").");
                             }
                         }
                     }

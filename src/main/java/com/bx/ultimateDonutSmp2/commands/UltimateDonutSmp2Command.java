@@ -89,9 +89,9 @@ public class UltimateDonutSmp2Command implements CommandExecutor, TabCompleter {
 
         try {
             plugin.reloadAllPluginConfigurations();
-            sender.sendMessage(ColorUtils.toComponent("&aUltimateDonutSMP2 configuration reloaded."));
+            sender.sendMessage(ColorUtils.toComponent("&aBagelSMP configuration reloaded."));
         } catch (Exception exception) {
-            plugin.getLogger().log(Level.SEVERE, "failed to reload ultimatedonutsmp2 configuration.", exception);
+            plugin.getLogger().log(Level.SEVERE, "failed to reload BagelSMP configuration.", exception);
             sender.sendMessage(ColorUtils.toComponent("&cFailed to reload configuration. Check console for details."));
         }
     }
@@ -362,7 +362,7 @@ public class UltimateDonutSmp2Command implements CommandExecutor, TabCompleter {
         FileConfiguration database = plugin.getConfigManager().getDatabase();
         FileConfiguration discord = plugin.getConfigManager().getDiscord();
 
-        sender.sendMessage(ColorUtils.toComponent("&8&m---------- &bUltimateDonutSMP2 setup &8&m----------"));
+        sender.sendMessage(ColorUtils.toComponent("&8&m---------- &#E8AC41BagelSMP setup &8&m----------"));
         sendCheck(sender, isJava21OrNewer(), "java",
                 System.getProperty("java.version", "unknown") + " (java 21+ required)");
         String server = plugin.getServer().getName() + " " + plugin.getServer().getBukkitVersion();

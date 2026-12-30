@@ -19,7 +19,7 @@ class AdminConfigDocumentTest {
     void editsShopTitleWithoutDroppingTheFileBanner() throws Exception {
         String original = Files.readString(Path.of("src/main/resources/shop.yml"));
         String banner = original.lines()
-                .filter(line -> line.startsWith("# UltimateDonutSMP"))
+                .filter(line -> line.startsWith("# BagelSMP"))
                 .findFirst()
                 .orElseThrow();
         AdminConfigDocument document = AdminConfigDocument.parse("shop.yml", original);

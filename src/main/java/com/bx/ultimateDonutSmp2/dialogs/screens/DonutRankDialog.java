@@ -56,7 +56,7 @@ public final class DonutRankDialog {
             try {
                 cleared = new DonutRankInstaller().clearBuiltInBadgePrefixes();
             } catch (RuntimeException | LinkageError exception) {
-                plugin.getLogger().log(Level.WARNING, "Could not remove duplicate Donut rank prefixes", exception);
+                plugin.getLogger().log(Level.WARNING, "Could not remove duplicate Bagel rank prefixes", exception);
             }
             int removed = cleared;
             plugin.getSpigotScheduler().runEntity(player, () -> {
@@ -148,8 +148,8 @@ public final class DonutRankDialog {
 
     private boolean showMenu(Player player) {
         DialogFactory.Screen screen = DialogFactory.screen(player)
-                .title("&fDonut ranks")
-                .externalTitle("Donut ranks")
+                .title("&fBagel ranks")
+                .externalTitle("Bagel ranks")
                 .columns(1)
                 .text("&7A custom LuckPerms rank stays hidden in the tab until that group has a &fprefix&7.")
                 .text("&7Own group, such as admin or mvp, uses Custom group. The name alone is not enough.")
@@ -211,7 +211,7 @@ public final class DonutRankDialog {
                 .title("&fGive or remove a rank")
                 .externalTitle("Give or remove a rank")
                 .columns(1)
-                .text("&7Type the player, then pick +, ++, or +++. Remove clears every Donut rank from that player.")
+                .text("&7Type the player, then pick +, ++, or +++. Remove clears every Bagel rank from that player.")
                 .text("&8Example: &fSteve")
                 .text(takeError(player))
                 .textInput(PLAYER, "&fPlayer &8— &7Example: &fSteve", "", 16, false);
@@ -234,7 +234,7 @@ public final class DonutRankDialog {
                 .text("&7Use a LuckPerms group you made yourself, such as admin or mvp. Prefixes are not added to donutplus, donutplusplus, or donutplusplusplus.")
                 .text("&7Those three already show &f+&7, &f++&7, and &f+++&7 in the tab.")
                 .text("&8Group example: &fadmin")
-                .text("&8Prefix example: &cAdmin &7or <#00A4FC>+")
+                .text("&8Prefix example: &cAdmin &7or <#E8AC41>+")
                 .text(takeError(player))
                 .textInput(GROUP, "&fGroup &8— &7Example: &fadmin", "", 36, false)
                 .textInput(PREFIX, "&fPrefix &8— &7Example: &cAdmin", "", 64, false)
@@ -310,7 +310,7 @@ public final class DonutRankDialog {
                     showSuccess(player, "&aInstalled the &f+&a, &f++&a, and &f+++&a groups with their permissions. No extra prefix was added.");
                 });
             } catch (RuntimeException | LinkageError exception) {
-                plugin.getLogger().log(Level.SEVERE, "Could not install Donut ranks in LuckPerms", exception);
+                plugin.getLogger().log(Level.SEVERE, "Could not install Bagel ranks in LuckPerms", exception);
                 plugin.getSpigotScheduler().runEntity(player, () -> {
                     if (player.isOnline()) {
                         error.put(player.getUniqueId(), "&cCould not update LuckPerms. Check the console.");
@@ -342,7 +342,7 @@ public final class DonutRankDialog {
                         ? exception.getMessage()
                         : "&cCould not give that rank. Check the console.";
                 if (!(exception instanceof IllegalArgumentException)) {
-                    plugin.getLogger().log(Level.SEVERE, "Could not give a Donut rank", exception);
+                    plugin.getLogger().log(Level.SEVERE, "Could not give a Bagel rank", exception);
                 }
                 plugin.getSpigotScheduler().runEntity(player, () -> {
                     if (player.isOnline()) {
@@ -405,7 +405,7 @@ public final class DonutRankDialog {
                             : "&aRemoved the &f+&a, &f++&a, and &f+++&a groups from LuckPerms.");
                 });
             } catch (RuntimeException | LinkageError exception) {
-                plugin.getLogger().log(Level.SEVERE, "Could not delete Donut ranks from LuckPerms", exception);
+                plugin.getLogger().log(Level.SEVERE, "Could not delete Bagel ranks from LuckPerms", exception);
                 plugin.getSpigotScheduler().runEntity(player, () -> {
                     if (player.isOnline()) {
                         error.put(player.getUniqueId(), "&cCould not delete the LuckPerms groups. Check the console.");
@@ -435,7 +435,7 @@ public final class DonutRankDialog {
                         ? exception.getMessage()
                         : "&cCould not remove that rank. Check the console.";
                 if (!(exception instanceof IllegalArgumentException)) {
-                    plugin.getLogger().log(Level.SEVERE, "Could not remove a Donut rank", exception);
+                    plugin.getLogger().log(Level.SEVERE, "Could not remove a Bagel rank", exception);
                 }
                 plugin.getSpigotScheduler().runEntity(player, () -> {
                     if (player.isOnline()) {

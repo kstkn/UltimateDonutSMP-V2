@@ -12,7 +12,7 @@ import static org.junit.jupiter.api.Assertions.assertNull;
 
 class ScoreboardTeamLineTest {
 
-    private static final String TEAM_LINE = "&#00A4FC &fTeam &#00A4FC%economy_team%     ";
+    private static final String TEAM_LINE = "&#E8AC41 &fTeam &#E8AC41%economy_team%     ";
     private static final String BOOSTER_LINE = "&fBooster &#A303F9%economy_booster_countdown%";
     private static final String SHARD_CUBOID_LINE = "&fShards &#A303F9%economy_shard_cuboid_display%";
 
@@ -66,7 +66,7 @@ class ScoreboardTeamLineTest {
     @Test
     void keepsARawTeamLineVisibleWithoutATeam() throws Exception {
         // Servers that still want the line can drop {team} and inline the text themselves.
-        String raw = "&fTeam &#00A4FC%economy_team%";
+        String raw = "&fTeam &#E8AC41%economy_team%";
         assertEquals(raw, resolve(raw, false));
     }
 }

@@ -1370,7 +1370,7 @@ public class SpawnManager {
 
     private String defaultDisplayName(AreaType type, int areaNumber) {
         return type == AreaType.SPAWN
-                ? "&#00A4FCspawn #" + areaNumber
+                ? "&#E8AC41spawn #" + areaNumber
                 : "&#A303F9afk #" + areaNumber;
     }
 

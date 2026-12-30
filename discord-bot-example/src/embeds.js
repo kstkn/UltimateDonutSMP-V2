@@ -2,7 +2,7 @@ import { EmbedBuilder } from 'discord.js';
 import { leaderboardTypes } from './database.js';
 import { formatKdr, formatMoney, formatNumber, formatPlaytime, formatValue } from './format.js';
 
-const accentColor = 0x22d3ee;
+const accentColor = 0xe8ac41;
 
 export function createStatsEmbed(player, requestedBy) {
   return new EmbedBuilder()
@@ -35,7 +35,7 @@ export function createStatsEmbed(player, requestedBy) {
         inline: false
       }
     )
-    .setFooter({ text: 'UltimateDonutSmp2 stats' })
+    .setFooter({ text: 'BagelSMP stats' })
     .setTimestamp();
 }
 
@@ -47,7 +47,7 @@ export function createLeaderboardEmbed(typeKey, entries, requestedBy) {
   });
 
   return new EmbedBuilder()
-    .setColor(0x38bdf8)
+    .setColor(accentColor)
     .setAuthor({ name: 'Leaderboard System', iconURL: skinFaceUrl(topPlayer.uuid) })
     .setTitle(`${type.label} Leaderboard`)
     .setDescription(`> Top player: **${escapeMarkdown(topPlayer.username)}** with \`${formatValue(type, topPlayer)}\``)
@@ -67,7 +67,7 @@ export function createLeaderboardEmbed(typeKey, entries, requestedBy) {
         inline: false
       }
     )
-    .setFooter({ text: 'UltimateDonutSmp2 leaderboard' })
+    .setFooter({ text: 'BagelSMP leaderboard' })
     .setTimestamp();
 }
 

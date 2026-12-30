@@ -16,7 +16,7 @@ by config merging on update.
 Comment at the top of the shipped file:
 
 ```text
-UltimateDonutSMP2 - Ranked PvP Arena Configuration
+BagelSMP - Ranked PvP Arena Configuration
 The ranked arena is a persistent free-for-all area with kits, Elo, ranks and
 levels. It does not tag combat on its own - whatever combat plugin you already
 run stays in charge of that.

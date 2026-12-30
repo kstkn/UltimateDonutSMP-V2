@@ -1,5 +1,5 @@
 # ==============================================================================
-# UltimateDonutSMP2 - Scoreboard Configuration
+# BagelSMP - Scoreboard Configuration
 # ==============================================================================
 
 SCOREBOARD:
@@ -32,7 +32,7 @@ SCOREBOARD:
   # line to animate it.
   LABELED:
     TITLE:
-      - '&#00A4FC&lYour Server'
+      - '&#E8AC41&lBagelSMP'
     LINES:
       - ''
       - '&#00FC00$ &7Balance &f%economy_nicestMoney%'
@@ -43,12 +43,12 @@ SCOREBOARD:
       - '&#F97603☠ &7Deaths &f%economy_deaths%'
       - '&#FCE300⌚ &7Played &f%economy_playtime%'
       - ''
-      - '&#00A4FC⌛ &7Next key-all &f%economy_keyall_countdown%'
+      - '&#E8AC41⌛ &7Next key-all &f%economy_keyall_countdown%'
       - '{shard_cuboid}'
       - '{shard_booster}'
       - ''
       - '&7Ping &#0069D6%economy_ping%ms'
-    TEAM-LINE: '&#00A4FC🪓 &7Team &f%economy_team%'
+    TEAM-LINE: '&#E8AC41🪓 &7Team &f%economy_team%'
     BOOSTER-LINE: '&#A303F9⚡ &7Booster ends in &f%economy_booster_countdown%'
     CUBOID-LINE: '&#A303F9⌛ &7Next shard &f%economy_shard_cuboid_display%'
 
@@ -71,7 +71,7 @@ SCOREBOARD:
   # Layout with <head>, <item:name> and <sprite:atlas:sprite> tags (Minecraft 1.21.9+ clients).
   SPRITE:
     TITLE:
-      - '&#00A4FC&lYour Server'
+      - '&#E8AC41&lBagelSMP'
     LINES:
       - ''
       - '<sprite:items:item/emerald> &7Balance &f%economy_nicestMoney%'
@@ -93,7 +93,7 @@ SCOREBOARD:
 
   # Fallback used by both styles for anything they leave unset.
   TITLE:
-    - '&#00A4FC&lYour Server'
+    - '&#E8AC41&lBagelSMP'
   LINES:
     - ''
     - '&#00FC00$ &7Balance &f%economy_nicestMoney%'
@@ -104,11 +104,11 @@ SCOREBOARD:
     - '&#F97603☠ &7Deaths &f%economy_deaths%'
     - '&#FCE300⌚ &7Played &f%economy_playtime%'
     - ''
-    - '&#00A4FC⌛ &7Next key-all &f%economy_keyall_countdown%'
+    - '&#E8AC41⌛ &7Next key-all &f%economy_keyall_countdown%'
     - '{shard_cuboid}'
     - '{shard_booster}'
     - ''
     - '&7Ping &#0069D6%economy_ping%ms'
-  TEAM-LINE: '&#00A4FC🪓 &7Team &f%economy_team%'
+  TEAM-LINE: '&#E8AC41🪓 &7Team &f%economy_team%'
   BOOSTER-LINE: '&#A303F9⚡ &7Booster ends in &f%economy_booster_countdown%'
   CUBOID-LINE: '&#A303F9⌛ &7Next shard &f%economy_shard_cuboid_display%'

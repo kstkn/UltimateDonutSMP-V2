@@ -5488,7 +5488,7 @@ public class DatabaseManager {
         }
 
         try (BufferedWriter writer = Files.newBufferedWriter(outputFile, StandardCharsets.UTF_8)) {
-            writer.write("-- UltimateDonutSmp2 server wipe backup");
+            writer.write("-- BagelSMP server wipe backup");
             writer.newLine();
             writer.write("-- Database type: " + databaseType.name());
             writer.newLine();

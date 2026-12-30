@@ -15,12 +15,12 @@ import static org.junit.jupiter.api.Assertions.assertFalse;
 class ServerListMotdTest {
 
     private static final List<String> LINES =
-            List.of("&e&lUltimateDonutSMP2", "&7%online%&8/&7%max_players% &7online");
+            List.of("&#E8AC41&lBagelSMP", "&7%online%&8/&7%max_players% &7online");
 
     @Test
     void bothCountsLandOnTheLineThatAsksForThem() {
         assertEquals(
-                "&e&lUltimateDonutSMP2\n&712&8/&760 &7online",
+                "&#E8AC41&lBagelSMP\n&712&8/&760 &7online",
                 ServerListProtocolLibBridge.renderMotd(LINES, 12, 60)
         );
     }
@@ -45,7 +45,7 @@ class ServerListMotdTest {
         String motd = ServerListProtocolLibBridge.renderMotd(LINES, 0, 60);
 
         assertFalse(motd.contains("%online%"), "an unresolved placeholder would be printed on the server list as it is");
-        assertEquals("&e&lUltimateDonutSMP2\n&70&8/&760 &7online", motd);
+        assertEquals("&#E8AC41&lBagelSMP\n&70&8/&760 &7online", motd);
     }
 
     @Test
@@ -59,7 +59,7 @@ class ServerListMotdTest {
     @Test
     void theBundledLinesAreReadyToTurnOnWithoutBeingRewritten() {
         assertEquals(
-                "&e&lUltimateDonutSMP2\n&73&8/&720 &7online",
+                "&#E8AC41&lBagelSMP\n&73&8/&720 &7online",
                 ServerListProtocolLibBridge.renderMotd(bundledConfig().getStringList("SERVER-LIST.MOTD"), 3, 20)
         );
     }

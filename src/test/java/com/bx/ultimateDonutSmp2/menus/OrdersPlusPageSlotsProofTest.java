@@ -19,7 +19,7 @@ class OrdersPlusPageSlotsProofTest {
         String managerSource = Files.readString(ORDERS_MANAGER);
         assertTrue(
                 managerSource.contains("GUI.MY_ORDERS.PLUS_PAGE_SLOTS"),
-                "Config-orders.yml.md tables PLUS_PAGE_SLOTS as the Donut++ page-2 lock fill"
+                "Config-orders.yml.md tables PLUS_PAGE_SLOTS as the Bagel++ page-2 lock fill"
         );
 
         String menuSource = Files.readString(MY_ORDERS_MENU);

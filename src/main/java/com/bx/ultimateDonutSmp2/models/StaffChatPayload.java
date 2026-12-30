@@ -58,7 +58,7 @@ public record StaffChatPayload(
 
         StringWriter writer = new StringWriter();
         try {
-            properties.store(writer, "UltimateDonutSmp2 network staff payload");
+            properties.store(writer, "BagelSMP network staff payload");
         } catch (IOException ignored) {
         }
         return writer.toString();

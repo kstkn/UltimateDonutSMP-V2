@@ -1,5 +1,5 @@
 # ==============================================================================
-# UltimateDonutSMP V2 - Dialog Configuration
+# BagelSMP - Dialog Configuration
 # ==============================================================================
 #
 # Dialogs are the client-side menus introduced in Minecraft 1.21.6. They need a
@@ -72,8 +72,8 @@ SCREENS:
 OTHER-SERVER: " &7(%server%)"
 
 MAIN-SCREEN:
-  TITLE: "UltimateDonutSmp V2"
-  EXTERNAL-TITLE: "UltimateDonutSmp V2"
+  TITLE: "BagelSMP"
+  EXTERNAL-TITLE: "BagelSMP"
   CAN-CLOSE-WITH-ESCAPE: true
   # Keep this on NONE. With CLOSE the client drops back to the world the moment a button is
   # pressed and only then receives the next screen, and Minecraft warps the mouse to the middle
@@ -111,7 +111,7 @@ MAIN-SCREEN:
 
 SETTINGS-SCREEN:
   TITLE: "Settings"
-  TEXT: "&7What would you like to set up in UltimateDonutSMP V2?"
+  TEXT: "&7What would you like to set up in BagelSMP?"
   EXTERNAL-TITLE: "Settings"
   AFTER-ACTION: NONE
   ITEM: ""
@@ -233,7 +233,7 @@ SETTINGS-SCREEN:
       NAME: "Visuals"
       LABEL: "<item:spyglass> Visuals"
       BUTTONS:
-        - LABEL: "Display Donut+: %ultimatedonutsmp2_setting_displaydonutplus%"
+        - LABEL: "Display Bagel+: %ultimatedonutsmp2_setting_displaydonutplus%"
           TOOLTIP: "Shows the ranks of other players"
           ACTION: "ultimatedonutsmp2:toggle_displaydonutplus"
         - LABEL: "Money Nametags: %ultimatedonutsmp2_setting_moneynametags%"
@@ -451,10 +451,10 @@ HOMES-SCREEN:
   FREE-SLOT-TOOLTIP: "Save this spot as a home"
   TEAM-LABEL: "Team Home"
   LOCKED-SLOT-LABEL: "&cLocked"
-  LOCKED-SLOT-TOOLTIP: "More homes come with Donut&#00A4FC+"
-  LOCKED-SLOT-TOOLTIP-PLUS: "More homes come with Donut&#00A4FC+"
-  LOCKED-SLOT-TOOLTIP-PLUS-PLUS: "More homes come with Donut&#00A4FC++"
-  LOCKED-SLOT-TOOLTIP-PLUS-PLUS-PLUS: "More homes come with Donut&#00A4FC+++"
+  LOCKED-SLOT-TOOLTIP: "More homes come with Bagel&#E8AC41+"
+  LOCKED-SLOT-TOOLTIP-PLUS: "More homes come with Bagel&#E8AC41+"
+  LOCKED-SLOT-TOOLTIP-PLUS-PLUS: "More homes come with Bagel&#E8AC41++"
+  LOCKED-SLOT-TOOLTIP-PLUS-PLUS-PLUS: "More homes come with Bagel&#E8AC41+++"
   EXPAND-LABEL: "+ More"
   # A free slot saves the home at once, as "Home 1", "Home 2" and so on, and it can be renamed later.
   # true asks for a name first, with the screen in HOME-NEW-SCREEN.

@@ -44,7 +44,7 @@ class RanksDialogEscTest {
                 (proxy, method, args) -> "getName".equals(method.getName()) ? "ZarxND" : null
         );
 
-        dialog.populate(player, screen, List.of(List.of("&bDonut+", "&7Perks")), "https://store.yourserver.net");
+        dialog.populate(player, screen, List.of(List.of("&#E8AC41Bagel+", "&7Perks")), "https://store.yourserver.net");
 
         assertEquals(List.of("https://store.yourserver.net"), screen.linkButtons);
         assertTrue(screen.linkExits.isEmpty(), "RanksDialog must not bind store URL to exitAction");

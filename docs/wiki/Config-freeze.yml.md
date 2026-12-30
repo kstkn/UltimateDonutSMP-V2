@@ -10,7 +10,7 @@ The logout rule is the important one — without it, disconnecting is a free esc
 Comment at the top of the shipped file:
 
 ```text
-UltimateDonutSMP2 - Freeze System Configuration
+BagelSMP - Freeze System Configuration
 ```
 
 | | |

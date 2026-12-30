@@ -293,7 +293,7 @@ SETTINGS:
     # Players can also be given ultimatedonutsmp2.homes.<1-100> directly, for example
     # ultimatedonutsmp2.homes.10 for ten homes, or ultimatedonutsmp2.homes.page.<1-100> to
     # hand out whole pages of five at a time
-    # Players with Donut+, Donut++, or Donut+++ automatically receive their configured home slots
+    # Players with Bagel+, Bagel++, or Bagel+++ automatically receive their configured home slots
     # The highest value the player has wins
     # Players without any of these permissions keep HOME-BASE-LIMIT above
     PERMISSIONS:
@@ -1456,7 +1456,7 @@ COMMAND-TOGGLES:
 ```yaml
 MESSAGE:
   - ''
-  - '&#00A4FCKey-All reward!'
+  - '&#E8AC41Key-All reward!'
   - '&fYou received &b{amount}x {crate}&f key.'
   - ''
 ```
@@ -1498,7 +1498,7 @@ KEY-GIVEAWAY:
     # Configuration section for Message.
     MESSAGE:
     - ''
-    - '&#00A4FCKey-All reward!'
+    - '&#E8AC41Key-All reward!'
     - '&fYou received &b{amount}x {crate}&f key.'
     - ''
 ```
@@ -1548,9 +1548,9 @@ TEAM:
 | `TABLIST.ICON-MEDIA` | `string` | Any text | `📹` | Icon media. |
 | `TABLIST.MEDIA-BADGE-FORMAT` | `string` | Any text | `&lt;#FF00A6&gt;&lt;icon_media&gt;` | Media badge format. |
 | `TABLIST.MEDIA-BADGE-PERMISSION` | `string` | Any text | `media` | Permission node. Leave empty to allow everyone. |
-| `TABLIST.DONUT-PLUS-FORMAT` | `string` | Any text | `&lt;#00A4FC&gt;+` | Donut plus format. |
-| `TABLIST.DONUT-PLUS-PLUS-FORMAT` | `string` | Any text | `&lt;#00A4FC&gt;++` | Donut plus plus format. |
-| `TABLIST.DONUT-PLUS-PLUS-PLUS-FORMAT` | `string` | Any text | `&lt;#00A4FC&gt;+++` | Donut plus plus plus format. |
+| `TABLIST.DONUT-PLUS-FORMAT` | `string` | Any text | `&lt;#E8AC41&gt;+` | Donut plus format. |
+| `TABLIST.DONUT-PLUS-PLUS-FORMAT` | `string` | Any text | `&lt;#E8AC41&gt;++` | Donut plus plus format. |
+| `TABLIST.DONUT-PLUS-PLUS-PLUS-FORMAT` | `string` | Any text | `&lt;#E8AC41&gt;+++` | Donut plus plus plus format. |
 | `TABLIST.NAME-FORMAT` | `string` | Any text | `&lt;media_badge&gt;%prefix%&lt;donut_badge&gt;&f&lt;nick&gt;%team_suffix%` | Name format. |
 | `TABLIST.HEADER` | `list` | A list of values | _list of 4 items_ | The header list. |
 | `TABLIST.FOOTER` | `list` | A list of values | _list of 3 items_ | The footer list. |
@@ -1561,7 +1561,7 @@ TEAM:
 ```yaml
 HEADER:
   - ''
-  - '<#00A6FF><bold>UltimateDonutSMP V2'
+  - '<#E8AC41><bold>BagelSMP'
   - '&f%online_compact% Players'
   - ''
 ```
@@ -1600,18 +1600,18 @@ TABLIST:
   MEDIA-BADGE-FORMAT: '<#FF00A6><icon_media>'
   # The text or value for Media Badge Permission. Available options: Any valid string text
   MEDIA-BADGE-PERMISSION: media
-  # The text or value for Donut+ Badge Format. Available options: Any valid string text
-  DONUT-PLUS-FORMAT: '<#00A4FC>+'
-  # The text or value for Donut++ Badge Format. Available options: Any valid string text
-  DONUT-PLUS-PLUS-FORMAT: '<#00A4FC>++'
-  # The text or value for Donut+++ Badge Format. Available options: Any valid string text
-  DONUT-PLUS-PLUS-PLUS-FORMAT: '<#00A4FC>+++'
+  # The text or value for Bagel+ Badge Format. Available options: Any valid string text
+  DONUT-PLUS-FORMAT: '<#E8AC41>+'
+  # The text or value for Bagel++ Badge Format. Available options: Any valid string text
+  DONUT-PLUS-PLUS-FORMAT: '<#E8AC41>++'
+  # The text or value for Bagel+++ Badge Format. Available options: Any valid string text
+  DONUT-PLUS-PLUS-PLUS-FORMAT: '<#E8AC41>+++'
   # The text or value for Name Format. Available options: Any valid string text
   NAME-FORMAT: '<media_badge>%prefix%<donut_badge>&f<nick>%team_suffix%'
   # Configuration section for Header.
   HEADER:
   - ''
-  - <#00A6FF><bold>UltimateDonutSMP V2
+  - <#E8AC41><bold>BagelSMP
   - '&f%online_compact% Players'
   - ''
   # Configuration section for Footer.
@@ -1639,7 +1639,7 @@ TABLIST:
 
 ```yaml
 MOTD:
-  - '&e&lUltimateDonutSMP2'
+  - '&#E8AC41&lBagelSMP'
   - '&7%online%&8/&7%max_players% &7online'
 ```
 
@@ -1660,7 +1660,7 @@ SERVER-LIST:
   # the number of players on the server and %max_players% the slot count, the same two tokens the
   # tablist header takes. Maintenance mode keeps its own text while it is on, set in network.yml
   MOTD:
-  - '&e&lUltimateDonutSMP2'
+  - '&#E8AC41&lBagelSMP'
   - '&7%online%&8/&7%max_players% &7online'
 ```
 

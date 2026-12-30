@@ -10,7 +10,10 @@ import java.util.List;
  */
 public final class DonutRankSetup {
 
-    public static final String SCOREBOARD_LINE = "&#00A4FC★ &fRank %luckperms_prefix%";
+    public static final String SCOREBOARD_LINE = "&#E8AC41★ &fRank %luckperms_prefix%";
+
+    /** The same line in the colour it had before the rebrand, still present in older scoreboard files. */
+    private static final String FORMER_SCOREBOARD_LINE = "&#00A4FC★ &fRank %luckperms_prefix%";
 
     public static final List<String> SCOREBOARD_LINE_PATHS = List.of(
             "SCOREBOARD.LABELED.LINES",
@@ -34,7 +37,7 @@ public final class DonutRankSetup {
                     "donutplus",
                     "+",
                     10,
-                    "<#00A4FC>+ ",
+                    "<#E8AC41>+ ",
                     null,
                     List.of("ultimatedonutsmp2.donutplus", "donutplus"),
                     "9 homes, 45 auction slots, 45 order slots"
@@ -43,7 +46,7 @@ public final class DonutRankSetup {
                     "donutplusplus",
                     "++",
                     20,
-                    "<#00A4FC>++ ",
+                    "<#E8AC41>++ ",
                     "donutplus",
                     List.of("ultimatedonutsmp2.donutplusplus", "donutplusplus"),
                     "27 homes, 90 auction slots, 90 order slots"
@@ -52,7 +55,7 @@ public final class DonutRankSetup {
                     "donutplusplusplus",
                     "+++",
                     30,
-                    "<#00A4FC>+++ ",
+                    "<#E8AC41>+++ ",
                     "donutplusplus",
                     List.of("ultimatedonutsmp2.donutplusplusplus", "donutplusplusplus"),
                     "90 homes, 90 auction slots, 90 order slots"
@@ -103,7 +106,7 @@ public final class DonutRankSetup {
                 .replaceAll("(?i)<#[0-9a-f]{6}>", "")
                 .replaceAll("(?i)&#[0-9a-f]{6}", "")
                 .replaceAll("(?i)[&§][0-9a-fk-or]", "")
-                .replaceAll("(?i)donut", "")
+                .replaceAll("(?i)donut|bagel", "")
                 .replaceAll("\\s+", "");
         return plain.equals("+") || plain.equals("++") || plain.equals("+++");
     }
@@ -164,6 +167,10 @@ public final class DonutRankSetup {
         return false;
     }
 
+    private static boolean isScoreboardRankLine(String line) {
+        return SCOREBOARD_LINE.equals(line) || FORMER_SCOREBOARD_LINE.equals(line);
+    }
+
     public static boolean hasScoreboardRankLine(String yaml) {
         if (yaml == null || yaml.isBlank()) {
             return false;
@@ -176,7 +183,7 @@ public final class DonutRankSetup {
             }
             for (AdminConfigDocument.Node element : list.elements()) {
                 if (element instanceof AdminConfigDocument.ScalarNode scalar
-                        && SCOREBOARD_LINE.equals(scalar.raw())) {
+                        && isScoreboardRankLine(scalar.raw())) {
                     return true;
                 }
             }
@@ -227,7 +234,7 @@ public final class DonutRankSetup {
             boolean removed = false;
             for (AdminConfigDocument.Node element : list.elements()) {
                 if (element instanceof AdminConfigDocument.ScalarNode scalar) {
-                    if (SCOREBOARD_LINE.equals(scalar.raw())) {
+                    if (isScoreboardRankLine(scalar.raw())) {
                         removed = true;
                         continue;
                     }

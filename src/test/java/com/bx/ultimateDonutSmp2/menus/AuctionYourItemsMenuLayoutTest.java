@@ -52,18 +52,18 @@ class AuctionYourItemsMenuLayoutTest {
         assertEquals("RED_STAINED_GLASS_PANE", shop.getString("YOUR-ITEMS.LOCKED-SLOT.MATERIAL"));
         assertEquals("&cLocked", shop.getString("YOUR-ITEMS.LOCKED-SLOT.NAME"));
         assertEquals(
-                List.of("&fMore slots come with Donut&b+"),
+                List.of("&fMore slots come with Bagel&#E8AC41+"),
                 shop.getStringList("YOUR-ITEMS.LOCKED-SLOT.LORE")
         );
         assertEquals("RED_STAINED_GLASS_PANE", shop.getString("YOUR-ITEMS.LOCKED-PLUS-SLOT.MATERIAL"));
         assertEquals("&cLocked", shop.getString("YOUR-ITEMS.LOCKED-PLUS-SLOT.NAME"));
         assertEquals(
-                List.of("&fEven more slots come with Donut&b++"),
+                List.of("&fEven more slots come with Bagel&#E8AC41++"),
                 shop.getStringList("YOUR-ITEMS.LOCKED-PLUS-SLOT.LORE")
         );
-        assertTrue(shop.getStringList("YOUR-ITEMS.LOCKED-SLOT.LORE").get(0).contains("Donut&b+"));
+        assertTrue(shop.getStringList("YOUR-ITEMS.LOCKED-SLOT.LORE").get(0).contains("Bagel&#E8AC41+"));
         assertFalse(shop.getStringList("YOUR-ITEMS.LOCKED-SLOT.LORE").get(0).contains("&bDonut"));
-        assertTrue(shop.getStringList("YOUR-ITEMS.LOCKED-PLUS-SLOT.LORE").get(0).contains("Donut&b++"));
+        assertTrue(shop.getStringList("YOUR-ITEMS.LOCKED-PLUS-SLOT.LORE").get(0).contains("Bagel&#E8AC41++"));
         assertFalse(shop.getStringList("YOUR-ITEMS.LOCKED-PLUS-SLOT.LORE").get(0).contains("&bDonut"));
     }
 
@@ -83,9 +83,9 @@ class AuctionYourItemsMenuLayoutTest {
     void controlRowLeavesGutterSlotsEmpty() {
         assertFalse(shop.contains("YOUR-ITEMS.BUTTONS.BACK"), "design uses Next page at 53, not Back");
         assertEquals(27, shop.getInt("YOUR-ITEMS.DONUT-PLUS-SLOTS") - shop.getInt("YOUR-ITEMS.UNLOCKED-SLOTS"),
-                "page 1 keeps 27 Donut+ locks when slots 18-44 are locked");
+                "page 1 keeps 27 Bagel+ locks when slots 18-44 are locked");
         assertEquals(45, shop.getInt("YOUR-ITEMS.PLUS-PAGE-SLOTS"),
-                "page 2 fills all five content rows with Donut++ locks");
+                "page 2 fills all five content rows with Bagel++ locks");
         assertEquals(45, shop.getInt("YOUR-ITEMS.BUTTONS.PREV.SLOT"));
         assertEquals(47, shop.getInt("YOUR-ITEMS.BUTTONS.FILTER.SLOT"));
         assertEquals(48, shop.getInt("YOUR-ITEMS.BUTTONS.QUICK-BUY.SLOT"));

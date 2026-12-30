@@ -33,7 +33,7 @@ All dialog titles, descriptions, button labels, and tooltips support `&` colour 
 Comment at the top of the shipped file:
 
 ```text
-UltimateDonutSMP V2 - Dialog Configuration
+BagelSMP - Dialog Configuration
 
 Dialogs are the client-side menus introduced in Minecraft 1.21.6. They need a
 Paper server (or a Paper fork) running 1.21.6 or newer. On Spigot, or on an
@@ -244,8 +244,8 @@ OTHER-SERVER: " &7(%server%)"
 
 | Option path | Type | Accepted values | Default | What it does |
 | :--- | :--- | :--- | :--- | :--- |
-| `MAIN-SCREEN.TITLE` | `string` | Any text | `UltimateDonutSmp V2` | Title text. Supports `&` colours and `&#RRGGBB` hex. |
-| `MAIN-SCREEN.EXTERNAL-TITLE` | `string` | Any text | `UltimateDonutSmp V2` | External title. |
+| `MAIN-SCREEN.TITLE` | `string` | Any text | `BagelSMP` | Title text. Supports `&` colours and `&#RRGGBB` hex. |
+| `MAIN-SCREEN.EXTERNAL-TITLE` | `string` | Any text | `BagelSMP` | External title. |
 | `MAIN-SCREEN.CAN-CLOSE-WITH-ESCAPE` | `boolean` | `true`, `false` | `true` | On/off for can close with escape. |
 | `MAIN-SCREEN.AFTER-ACTION` | `string` | Any text | `NONE` | Keep this on NONE. With CLOSE the client drops back to the world the moment a button is pressed and only then receives the next screen, and Minecraft warps the mouse to the middle of the window every time a GUI opens from the world -- so every click threw the cursor to the centre. A button that opens nothing is closed by the plugin itself, so nothing needs CLOSE. |
 | `MAIN-SCREEN.PAUSE` | `boolean` | `true`, `false` | `false` | On/off for pause. |
@@ -278,8 +278,8 @@ BUTTONS:
 
 ```yaml
 MAIN-SCREEN:
-  TITLE: "UltimateDonutSmp V2"
-  EXTERNAL-TITLE: "UltimateDonutSmp V2"
+  TITLE: "BagelSMP"
+  EXTERNAL-TITLE: "BagelSMP"
   CAN-CLOSE-WITH-ESCAPE: true
   # Keep this on NONE. With CLOSE the client drops back to the world the moment a button is
   # pressed and only then receives the next screen, and Minecraft warps the mouse to the middle
@@ -327,7 +327,7 @@ MAIN-SCREEN:
 | Option path | Type | Accepted values | Default | What it does |
 | :--- | :--- | :--- | :--- | :--- |
 | `SETTINGS-SCREEN.TITLE` | `string` | Any text | `Settings` | Title text. Supports `&` colours and `&#RRGGBB` hex. |
-| `SETTINGS-SCREEN.TEXT` | `string` | Any text | `&7What would you like to set up in UltimateDonutSMP V2?` | Text. |
+| `SETTINGS-SCREEN.TEXT` | `string` | Any text | `&7What would you like to set up in BagelSMP?` | Text. |
 | `SETTINGS-SCREEN.EXTERNAL-TITLE` | `string` | Any text | `Settings` | External title. |
 | `SETTINGS-SCREEN.AFTER-ACTION` | `string` | Any text | `NONE` | After action. |
 | `SETTINGS-SCREEN.ITEM` | `string` | Any text | `''` | Item. |
@@ -410,7 +410,7 @@ CATEGORIES:
       LABEL: 'Fast Crystals: %ultimatedonutsmp2_setting_fastcrystals%', TOOLTIP: Makes
         end crystals react faster in a fight}], ID: gameplay, LABEL: '<item:iron_pickaxe>
     Gameplay', NAME: Gameplay}
-  - {BUTTONS: [{ACTION: 'ultimatedonutsmp2:toggle_displaydonutplus', LABEL: 'Display Donut+:
+  - {BUTTONS: [{ACTION: 'ultimatedonutsmp2:toggle_displaydonutplus', LABEL: 'Display Bagel+:
         %ultimatedonutsmp2_setting_displaydonutplus%', TOOLTIP: Shows the ranks of
         other players}, {ACTION: 'ultimatedonutsmp2:toggle_moneynametags', LABEL: 'Money
         Nametags: %ultimatedonutsmp2_setting_moneynametags%', TOOLTIP: Shows how rich
@@ -450,7 +450,7 @@ CATEGORIES:
 ```yaml
 SETTINGS-SCREEN:
   TITLE: "Settings"
-  TEXT: "&7What would you like to set up in UltimateDonutSMP V2?"
+  TEXT: "&7What would you like to set up in BagelSMP?"
   EXTERNAL-TITLE: "Settings"
   AFTER-ACTION: NONE
   ITEM: ""
@@ -990,10 +990,10 @@ LEADERBOARD-RANKING-SCREEN:
 | `HOMES-SCREEN.FREE-SLOT-TOOLTIP` | `string` | Any text | `Save this spot as a home` | Free slot tooltip. |
 | `HOMES-SCREEN.TEAM-LABEL` | `string` | Any text | `Team Home` | Team label. |
 | `HOMES-SCREEN.LOCKED-SLOT-LABEL` | `string` | Any text | `&cLocked` | Locked slot label. |
-| `HOMES-SCREEN.LOCKED-SLOT-TOOLTIP` | `string` | Any text | `More homes come with Donut&#00A4FC+` | Locked slot tooltip. |
-| `HOMES-SCREEN.LOCKED-SLOT-TOOLTIP-PLUS` | `string` | Any text | `More homes come with Donut&#00A4FC+` | Locked slot tooltip plus. |
-| `HOMES-SCREEN.LOCKED-SLOT-TOOLTIP-PLUS-PLUS` | `string` | Any text | `More homes come with Donut&#00A4FC++` | Locked slot tooltip plus plus. |
-| `HOMES-SCREEN.LOCKED-SLOT-TOOLTIP-PLUS-PLUS-PLUS` | `string` | Any text | `More homes come with Donut&#00A4FC+++` | Locked slot tooltip plus plus plus. |
+| `HOMES-SCREEN.LOCKED-SLOT-TOOLTIP` | `string` | Any text | `More homes come with Bagel&#E8AC41+` | Locked slot tooltip. |
+| `HOMES-SCREEN.LOCKED-SLOT-TOOLTIP-PLUS` | `string` | Any text | `More homes come with Bagel&#E8AC41+` | Locked slot tooltip plus. |
+| `HOMES-SCREEN.LOCKED-SLOT-TOOLTIP-PLUS-PLUS` | `string` | Any text | `More homes come with Bagel&#E8AC41++` | Locked slot tooltip plus plus. |
+| `HOMES-SCREEN.LOCKED-SLOT-TOOLTIP-PLUS-PLUS-PLUS` | `string` | Any text | `More homes come with Bagel&#E8AC41+++` | Locked slot tooltip plus plus plus. |
 | `HOMES-SCREEN.EXPAND-LABEL` | `string` | Any text | `+ More` | Expand label. |
 | `HOMES-SCREEN.ASK-FOR-NAME` | `boolean` | `true`, `false` | `false` | A free slot saves the home at once, as "Home 1", "Home 2" and so on, and it can be renamed later. true asks for a name first, with the screen in HOME-NEW-SCREEN. |
 | `HOMES-SCREEN.TOTAL-SLOTS` | `integer` | Any integer | `90` | Total slots. |
@@ -1033,10 +1033,10 @@ HOMES-SCREEN:
   FREE-SLOT-TOOLTIP: "Save this spot as a home"
   TEAM-LABEL: "Team Home"
   LOCKED-SLOT-LABEL: "&cLocked"
-  LOCKED-SLOT-TOOLTIP: "More homes come with Donut&#00A4FC+"
-  LOCKED-SLOT-TOOLTIP-PLUS: "More homes come with Donut&#00A4FC+"
-  LOCKED-SLOT-TOOLTIP-PLUS-PLUS: "More homes come with Donut&#00A4FC++"
-  LOCKED-SLOT-TOOLTIP-PLUS-PLUS-PLUS: "More homes come with Donut&#00A4FC+++"
+  LOCKED-SLOT-TOOLTIP: "More homes come with Bagel&#E8AC41+"
+  LOCKED-SLOT-TOOLTIP-PLUS: "More homes come with Bagel&#E8AC41+"
+  LOCKED-SLOT-TOOLTIP-PLUS-PLUS: "More homes come with Bagel&#E8AC41++"
+  LOCKED-SLOT-TOOLTIP-PLUS-PLUS-PLUS: "More homes come with Bagel&#E8AC41+++"
   EXPAND-LABEL: "+ More"
   # A free slot saves the home at once, as "Home 1", "Home 2" and so on, and it can be renamed later.
   # true asks for a name first, with the screen in HOME-NEW-SCREEN.

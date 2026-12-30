@@ -152,8 +152,8 @@ public class OrdersMyOrdersMenu extends BaseMenu {
     private ItemStack lockedPane(boolean plusPlus) {
         String path = plusPlus ? "ORDERS.GUI.MY_ORDERS.LOCKED_PLUS" : "ORDERS.GUI.MY_ORDERS.LOCKED";
         String loreFallback = plusPlus
-                ? "&fEven more orders come with &bDonut++&f"
-                : "&fMore orders come with Donut&b+&f";
+                ? "&fEven more orders come with &#E8AC41Bagel++&f"
+                : "&fMore orders come with Bagel&#E8AC41+&f";
         return ItemUtils.createItem(
                 OrdersMenuSupport.material(plugin, "GUI.MY_ORDERS.BUTTONS.LOCKED.MATERIAL", Material.RED_STAINED_GLASS_PANE),
                 OrdersMenuSupport.text(plugin, path + ".NAME", "&cMax Orders"),

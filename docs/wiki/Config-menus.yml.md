@@ -541,7 +541,7 @@ LORE:
 | :--- | :--- | :--- | :--- | :--- |
 | `RANK-STORE-MENU.BUTTONS.DONUT_PLUS.MATERIAL` | `string` | Any text | `PLAYER_HEAD` | Bukkit `Material` name for the icon. |
 | `RANK-STORE-MENU.BUTTONS.DONUT_PLUS.SLOT` | `integer` | Any integer | `13` | Inventory slot, `0` is the top-left cell. |
-| `RANK-STORE-MENU.BUTTONS.DONUT_PLUS.DISPLAY-NAME` | `string` | Any text | `&fDonut&#00A4FC+` | Item name. Supports `&` colours and `&#RRGGBB` hex. |
+| `RANK-STORE-MENU.BUTTONS.DONUT_PLUS.DISPLAY-NAME` | `string` | Any text | `&fBagel&#E8AC41+` | Item name. Supports `&` colours and `&#RRGGBB` hex. |
 | `RANK-STORE-MENU.BUTTONS.DONUT_PLUS.LORE` | `list` | A list of values | _list of 3 items_ | Tooltip lines under the item name. |
 | `RANK-STORE-MENU.BUTTONS.DONUT_PLUS.COMMAND` | `string` | Any text | `''` | HEAD-TEXTURE: 'https://textures.minecraft.net/texture/&lt;texture id&gt;' |
 
@@ -565,7 +565,7 @@ LORE:
 | :--- | :--- | :--- | :--- | :--- |
 | `RANK-STORE-MENU.BUTTONS.DONUT_PLUS_PLUS.MATERIAL` | `string` | Any text | `PLAYER_HEAD` | Bukkit `Material` name for the icon. |
 | `RANK-STORE-MENU.BUTTONS.DONUT_PLUS_PLUS.SLOT` | `integer` | Any integer | `14` | Inventory slot, `0` is the top-left cell. |
-| `RANK-STORE-MENU.BUTTONS.DONUT_PLUS_PLUS.DISPLAY-NAME` | `string` | Any text | `&fDonut&#00A4FC++` | Item name. Supports `&` colours and `&#RRGGBB` hex. |
+| `RANK-STORE-MENU.BUTTONS.DONUT_PLUS_PLUS.DISPLAY-NAME` | `string` | Any text | `&fBagel&#E8AC41++` | Item name. Supports `&` colours and `&#RRGGBB` hex. |
 | `RANK-STORE-MENU.BUTTONS.DONUT_PLUS_PLUS.LORE` | `list` | A list of values | _list of 3 items_ | Tooltip lines under the item name. |
 | `RANK-STORE-MENU.BUTTONS.DONUT_PLUS_PLUS.COMMAND` | `string` | Any text | `''` | HEAD-TEXTURE: 'https://textures.minecraft.net/texture/&lt;texture id&gt;' |
 
@@ -589,7 +589,7 @@ LORE:
 | :--- | :--- | :--- | :--- | :--- |
 | `RANK-STORE-MENU.BUTTONS.DONUT_PLUS_PLUS_PLUS.MATERIAL` | `string` | Any text | `PLAYER_HEAD` | Bukkit `Material` name for the icon. |
 | `RANK-STORE-MENU.BUTTONS.DONUT_PLUS_PLUS_PLUS.SLOT` | `integer` | Any integer | `15` | Inventory slot, `0` is the top-left cell. |
-| `RANK-STORE-MENU.BUTTONS.DONUT_PLUS_PLUS_PLUS.DISPLAY-NAME` | `string` | Any text | `&fDonut&#00A4FC+++` | Item name. Supports `&` colours and `&#RRGGBB` hex. |
+| `RANK-STORE-MENU.BUTTONS.DONUT_PLUS_PLUS_PLUS.DISPLAY-NAME` | `string` | Any text | `&fBagel&#E8AC41+++` | Item name. Supports `&` colours and `&#RRGGBB` hex. |
 | `RANK-STORE-MENU.BUTTONS.DONUT_PLUS_PLUS_PLUS.LORE` | `list` | A list of values | _list of 3 items_ | Tooltip lines under the item name. |
 | `RANK-STORE-MENU.BUTTONS.DONUT_PLUS_PLUS_PLUS.COMMAND` | `string` | Any text | `''` | HEAD-TEXTURE: 'https://textures.minecraft.net/texture/&lt;texture id&gt;' |
 
@@ -629,7 +629,7 @@ RANK-STORE-MENU:
     DONUT_PLUS:
       MATERIAL: PLAYER_HEAD
       SLOT: 13
-      DISPLAY-NAME: '&fDonut&#00A4FC+'
+      DISPLAY-NAME: '&fBagel&#E8AC41+'
       LORE:
       - '&f9 &7homes'
       - '&f45 &7auction listings'
@@ -639,7 +639,7 @@ RANK-STORE-MENU:
     DONUT_PLUS_PLUS:
       MATERIAL: PLAYER_HEAD
       SLOT: 14
-      DISPLAY-NAME: '&fDonut&#00A4FC++'
+      DISPLAY-NAME: '&fBagel&#E8AC41++'
       LORE:
       - '&f27 &7homes'
       - '&f90 &7auction listings'
@@ -649,7 +649,7 @@ RANK-STORE-MENU:
     DONUT_PLUS_PLUS_PLUS:
       MATERIAL: PLAYER_HEAD
       SLOT: 15
-      DISPLAY-NAME: '&fDonut&#00A4FC+++'
+      DISPLAY-NAME: '&fBagel&#E8AC41+++'
       LORE:
       - '&f90 &7homes'
       - '&f90 &7auction listings'
@@ -819,7 +819,7 @@ Each entry under `PREFERENCES-MENU.BUTTONS` is keyed by a name you choose, and e
 | `EXPLOSION_PARTICLES` | `&#6BF18DExplosion Particles` | `TNT` | `19` |
 | `EXPLOSION_SOUNDS` | `&#6BF18DExplosion Sounds` | `GOAT_HORN` | `20` |
 | `COMBAT_TIMER` | `&#6BF18DCombat Timer` | `DIAMOND_SWORD` | `21` |
-| `DISPLAY_DONUT_PLUS` | `&#6BF18DDisplay Donut+` | `FEATHER` | `22` |
+| `DISPLAY_DONUT_PLUS` | `&#6BF18DDisplay Bagel+` | `FEATHER` | `22` |
 | `MONEY_NAMETAGS` | `&#6BF18DMoney Nametags` | `NAME_TAG` | `23` |
 | `PRICE_TAGS` | `&#6BF18DPrice Tags` | `DIAMOND` | `24` |
 | `TPA_PROMPTS` | `&#6BF18DAsk Before Tpa` | `COMPASS` | `25` |
@@ -2584,7 +2584,7 @@ SELL-SHULKERS-CONFIRM-MENU:
 | `GUIDE-MENU.NAVIGATION.PAGE-INFO-SLOT` | `integer` | Any integer | `22` | Inventory slot, `0` is the top-left cell. |
 | `GUIDE-MENU.NAVIGATION.NEXT-SLOT` | `integer` | Any integer | `26` | Inventory slot, `0` is the top-left cell. |
 | `GUIDE-MENU.NAVIGATION.PAGE-INFO-MATERIAL` | `string` | Any text | `BOOK` | Page info material. |
-| `GUIDE-MENU.NAVIGATION.PAGE-INFO-NAME` | `string` | Any text | `&#00A4FCHelp Pages` | Page info name. |
+| `GUIDE-MENU.NAVIGATION.PAGE-INFO-NAME` | `string` | Any text | `&#E8AC41Help Pages` | Page info name. |
 | `GUIDE-MENU.NAVIGATION.PAGE-INFO-LORE` | `list` | A list of values | _list of 2 items_ | The page info lore list. |
 
 <details>
@@ -2619,13 +2619,13 @@ Each entry under `GUIDE-MENU.PAGES.1.BUTTONS` is keyed by a name you choose, and
 
 | Entry key | `NAME` | `MATERIAL` | `SLOT` |
 | :--- | :--- | :--- | :--- |
-| `SERVER` | `&#00A4FCYour Server` | `LANTERN` | `10` |
-| `ECONOMY` | `&#00A4FCEarning Money` | `GOLD_INGOT` | `11` |
-| `RULES` | `&#00A4FCRules` | `KNOWLEDGE_BOOK` | `12` |
-| `LEADERBOARDS` | `&#00A4FCTop Players` | `CLOCK` | `13` |
-| `SHARDS` | `&#00A4FCShards` | `AMETHYST_SHARD` | `14` |
-| `SETTINGS` | `&#00A4FCSettings` | `GRAY_DYE` | `15` |
-| `RTP` | `&#00A4FCRandom Teleport` | `OAK_SAPLING` | `16` |
+| `SERVER` | `&#E8AC41BagelSMP` | `LANTERN` | `10` |
+| `ECONOMY` | `&#E8AC41Earning Money` | `GOLD_INGOT` | `11` |
+| `RULES` | `&#E8AC41Rules` | `KNOWLEDGE_BOOK` | `12` |
+| `LEADERBOARDS` | `&#E8AC41Top Players` | `CLOCK` | `13` |
+| `SHARDS` | `&#E8AC41Shards` | `AMETHYST_SHARD` | `14` |
+| `SETTINGS` | `&#E8AC41Settings` | `GRAY_DYE` | `15` |
+| `RTP` | `&#E8AC41Random Teleport` | `OAK_SAPLING` | `16` |
 
 | Key | Type | Accepted values | Required? | What it does |
 | :--- | :--- | :--- | :--- | :--- |
@@ -2654,13 +2654,13 @@ Each entry under `GUIDE-MENU.PAGES.2.BUTTONS` is keyed by a name you choose, and
 
 | Entry key | `NAME` | `MATERIAL` | `SLOT` |
 | :--- | :--- | :--- | :--- |
-| `START_HERE` | `&#00A4FCStart Here` | `BOOK` | `10` |
-| `MONEY` | `&#00A4FCMake Money` | `GOLD_INGOT` | `11` |
-| `HOMES` | `&#00A4FCHomes` | `RED_BED` | `12` |
-| `TEAMS` | `&#00A4FCTeams` | `IRON_HELMET` | `13` |
-| `COMBAT` | `&#00A4FCCombat Tips` | `DIAMOND_SWORD` | `14` |
-| `SPAWN` | `&#00A4FCSpawn` | `COMPASS` | `15` |
-| `RTP_GUIDE` | `&#00A4FCRTP Guide` | `OAK_SAPLING` | `16` |
+| `START_HERE` | `&#E8AC41Start Here` | `BOOK` | `10` |
+| `MONEY` | `&#E8AC41Make Money` | `GOLD_INGOT` | `11` |
+| `HOMES` | `&#E8AC41Homes` | `RED_BED` | `12` |
+| `TEAMS` | `&#E8AC41Teams` | `IRON_HELMET` | `13` |
+| `COMBAT` | `&#E8AC41Combat Tips` | `DIAMOND_SWORD` | `14` |
+| `SPAWN` | `&#E8AC41Spawn` | `COMPASS` | `15` |
+| `RTP_GUIDE` | `&#E8AC41RTP Guide` | `OAK_SAPLING` | `16` |
 
 | Key | Type | Accepted values | Required? | What it does |
 | :--- | :--- | :--- | :--- | :--- |
@@ -2690,13 +2690,13 @@ Each entry under `GUIDE-MENU.PAGES.3.BUTTONS` is keyed by a name you choose, and
 
 | Entry key | `NAME` | `MATERIAL` | `SLOT` |
 | :--- | :--- | :--- | :--- |
-| `SHOP` | `&#00A4FCShop` | `EMERALD` | `10` |
-| `SELL` | `&#00A4FCSell` | `CHEST` | `11` |
-| `TPA` | `&#00A4FCTeleport Requests` | `ENDER_PEARL` | `12` |
-| `LEADERBOARDS_GUIDE` | `&#00A4FCTop Players` | `CLOCK` | `13` |
-| `SETTINGS_GUIDE` | `&#00A4FCSettings` | `GRAY_DYE` | `14` |
-| `RULES_GUIDE` | `&#00A4FCRules` | `KNOWLEDGE_BOOK` | `15` |
-| `SOCIAL_GUIDE` | `&#00A4FCSocial & Media` | `PINK_DYE` | `16` |
+| `SHOP` | `&#E8AC41Shop` | `EMERALD` | `10` |
+| `SELL` | `&#E8AC41Sell` | `CHEST` | `11` |
+| `TPA` | `&#E8AC41Teleport Requests` | `ENDER_PEARL` | `12` |
+| `LEADERBOARDS_GUIDE` | `&#E8AC41Top Players` | `CLOCK` | `13` |
+| `SETTINGS_GUIDE` | `&#E8AC41Settings` | `GRAY_DYE` | `14` |
+| `RULES_GUIDE` | `&#E8AC41Rules` | `KNOWLEDGE_BOOK` | `15` |
+| `SOCIAL_GUIDE` | `&#E8AC41Social & Media` | `PINK_DYE` | `16` |
 
 | Key | Type | Accepted values | Required? | What it does |
 | :--- | :--- | :--- | :--- | :--- |
@@ -2718,7 +2718,7 @@ GUIDE-MENU:
     PAGE-INFO-SLOT: 22
     NEXT-SLOT: 26
     PAGE-INFO-MATERIAL: BOOK
-    PAGE-INFO-NAME: '&#00A4FCHelp Pages'
+    PAGE-INFO-NAME: '&#E8AC41Help Pages'
     PAGE-INFO-LORE:
     - '&7Page: &f{page}&7/&f{pages}'
     - '&7Click the arrows to keep reading.'
@@ -2730,7 +2730,7 @@ GUIDE-MENU:
         SERVER:
           MATERIAL: LANTERN
           SLOT: 10
-          NAME: '&#00A4FCYour Server'
+          NAME: '&#E8AC41BagelSMP'
           LORE:
           - '&fA survival world with its own economy.'
           - '&fSettle down and make your name.'
@@ -2741,7 +2741,7 @@ GUIDE-MENU:
         ECONOMY:
           MATERIAL: GOLD_INGOT
           SLOT: 11
-          NAME: '&#00A4FCEarning Money'
+          NAME: '&#E8AC41Earning Money'
           LORE:
           - '&fTurn crops, ores and mob drops into money.'
           - '&fSpend it on gear, or on what others sell.'
@@ -2750,7 +2750,7 @@ GUIDE-MENU:
         RULES:
           MATERIAL: KNOWLEDGE_BOOK
           SLOT: 12
-          NAME: '&#00A4FCRules'
+          NAME: '&#E8AC41Rules'
           LORE:
           - '&fA short list that keeps things fair.'
           - '&fBreaking it can get you banned.'
@@ -2786,7 +2786,7 @@ GUIDE-MENU:
 | :--- | :--- | :--- | :--- | :--- |
 | `RULE-PAGES-MENU.BUTTONS.RULE_1.MATERIAL` | `string` | Any text | `KNOWLEDGE_BOOK` | Bukkit `Material` name for the icon. |
 | `RULE-PAGES-MENU.BUTTONS.RULE_1.SLOT` | `integer` | Any integer | `12` | Inventory slot, `0` is the top-left cell. |
-| `RULE-PAGES-MENU.BUTTONS.RULE_1.NAME` | `string` | Any text | `&#00A4FCPlaying Fair` | Display name shown to players. |
+| `RULE-PAGES-MENU.BUTTONS.RULE_1.NAME` | `string` | Any text | `&#E8AC41Playing Fair` | Display name shown to players. |
 | `RULE-PAGES-MENU.BUTTONS.RULE_1.LORE` | `list` | A list of values | _list of 8 items_ | Tooltip lines under the item name. |
 
 <details>
@@ -2794,14 +2794,14 @@ GUIDE-MENU:
 
 ```yaml
 LORE:
-  - '&#00A4FC● &fPlay without cheats or hacked clients'
-  - '&#00A4FC● &fNo mods that show ores, players or health'
-  - '&#00A4FC● &fNo macros and no auto-clickers'
-  - '&#00A4FC● &fFound a bug? Report it, don''t use it'
-  - '&#00A4FC● &fNo duplicated items'
-  - '&#00A4FC● &fNo sales for real money'
-  - '&#00A4FC● &fDon''t look up the world seed'
-  - '&#00A4FC● &fOne person, one account'
+  - '&#E8AC41● &fPlay without cheats or hacked clients'
+  - '&#E8AC41● &fNo mods that show ores, players or health'
+  - '&#E8AC41● &fNo macros and no auto-clickers'
+  - '&#E8AC41● &fFound a bug? Report it, don''t use it'
+  - '&#E8AC41● &fNo duplicated items'
+  - '&#E8AC41● &fNo sales for real money'
+  - '&#E8AC41● &fDon''t look up the world seed'
+  - '&#E8AC41● &fOne person, one account'
 ```
 
 </details>
@@ -2814,7 +2814,7 @@ LORE:
 | :--- | :--- | :--- | :--- | :--- |
 | `RULE-PAGES-MENU.BUTTONS.RULE_2.MATERIAL` | `string` | Any text | `KNOWLEDGE_BOOK` | Bukkit `Material` name for the icon. |
 | `RULE-PAGES-MENU.BUTTONS.RULE_2.SLOT` | `integer` | Any integer | `14` | Inventory slot, `0` is the top-left cell. |
-| `RULE-PAGES-MENU.BUTTONS.RULE_2.NAME` | `string` | Any text | `&#00A4FCGetting Along` | Display name shown to players. |
+| `RULE-PAGES-MENU.BUTTONS.RULE_2.NAME` | `string` | Any text | `&#E8AC41Getting Along` | Display name shown to players. |
 | `RULE-PAGES-MENU.BUTTONS.RULE_2.LORE` | `list` | A list of values | _list of 9 items_ | Tooltip lines under the item name. |
 
 <details>
@@ -2822,14 +2822,14 @@ LORE:
 
 ```yaml
 LORE:
-  - '&#00A4FC● &fBe kind, no insults and no hate'
-  - '&#00A4FC● &fNo threats, not even as a joke'
-  - '&#00A4FC● &fDon''t flood the chat'
-  - '&#00A4FC● &fNo ads for other servers'
-  - '&#00A4FC● &fKeep private details of others private'
-  - '&#00A4FC● &fDon''t pose as staff'
-  - '&#00A4FC● &fBanned? Appeal, don''t switch accounts'
-  - '&#00A4FC● &fSaw a cheater? Tell us on Discord:'
+  - '&#E8AC41● &fBe kind, no insults and no hate'
+  - '&#E8AC41● &fNo threats, not even as a joke'
+  - '&#E8AC41● &fDon''t flood the chat'
+  - '&#E8AC41● &fNo ads for other servers'
+  - '&#E8AC41● &fKeep private details of others private'
+  - '&#E8AC41● &fDon''t pose as staff'
+  - '&#E8AC41● &fBanned? Appeal, don''t switch accounts'
+  - '&#E8AC41● &fSaw a cheater? Tell us on Discord:'
   - '  &#F97603discord.gg/yourserver'
 ```
 
@@ -2846,29 +2846,29 @@ RULE-PAGES-MENU:
     RULE_1:
       MATERIAL: KNOWLEDGE_BOOK
       SLOT: 12
-      NAME: '&#00A4FCPlaying Fair'
+      NAME: '&#E8AC41Playing Fair'
       LORE:
-      - "&#00A4FC● &fPlay without cheats or hacked clients"
-      - "&#00A4FC● &fNo mods that show ores, players or health"
-      - "&#00A4FC● &fNo macros and no auto-clickers"
-      - "&#00A4FC● &fFound a bug? Report it, don't use it"
-      - "&#00A4FC● &fNo duplicated items"
-      - "&#00A4FC● &fNo sales for real money"
-      - "&#00A4FC● &fDon't look up the world seed"
-      - "&#00A4FC● &fOne person, one account"
+      - "&#E8AC41● &fPlay without cheats or hacked clients"
+      - "&#E8AC41● &fNo mods that show ores, players or health"
+      - "&#E8AC41● &fNo macros and no auto-clickers"
+      - "&#E8AC41● &fFound a bug? Report it, don't use it"
+      - "&#E8AC41● &fNo duplicated items"
+      - "&#E8AC41● &fNo sales for real money"
+      - "&#E8AC41● &fDon't look up the world seed"
+      - "&#E8AC41● &fOne person, one account"
     RULE_2:
       MATERIAL: KNOWLEDGE_BOOK
       SLOT: 14
-      NAME: '&#00A4FCGetting Along'
+      NAME: '&#E8AC41Getting Along'
       LORE:
-      - "&#00A4FC● &fBe kind, no insults and no hate"
-      - "&#00A4FC● &fNo threats, not even as a joke"
-      - "&#00A4FC● &fDon't flood the chat"
-      - "&#00A4FC● &fNo ads for other servers"
-      - "&#00A4FC● &fKeep private details of others private"
-      - "&#00A4FC● &fDon't pose as staff"
-      - "&#00A4FC● &fBanned? Appeal, don't switch accounts"
-      - "&#00A4FC● &fSaw a cheater? Tell us on Discord:"
+      - "&#E8AC41● &fBe kind, no insults and no hate"
+      - "&#E8AC41● &fNo threats, not even as a joke"
+      - "&#E8AC41● &fDon't flood the chat"
+      - "&#E8AC41● &fNo ads for other servers"
+      - "&#E8AC41● &fKeep private details of others private"
+      - "&#E8AC41● &fDon't pose as staff"
+      - "&#E8AC41● &fBanned? Appeal, don't switch accounts"
+      - "&#E8AC41● &fSaw a cheater? Tell us on Discord:"
       - '  &#F97603discord.gg/yourserver'
 ```
 
@@ -3015,7 +3015,7 @@ AFK-PICKER-MENU:
 | :--- | :--- | :--- | :--- | :--- |
 | `SPAWN-PICKER-MENU.ANY-AREA-BUTTON.SLOT` | `integer` | Any integer | `49` | Inventory slot, `0` is the top-left cell. |
 | `SPAWN-PICKER-MENU.ANY-AREA-BUTTON.MATERIAL` | `string` | Any text | `LIGHT_BLUE_GLAZED_TERRACOTTA` | Bukkit `Material` name for the icon. |
-| `SPAWN-PICKER-MENU.ANY-AREA-BUTTON.DISPLAY-NAME` | `string` | Any text | `&#00A4FCSpawn` | Item name. Supports `&` colours and `&#RRGGBB` hex. |
+| `SPAWN-PICKER-MENU.ANY-AREA-BUTTON.DISPLAY-NAME` | `string` | Any text | `&#E8AC41Spawn` | Item name. Supports `&` colours and `&#RRGGBB` hex. |
 | `SPAWN-PICKER-MENU.ANY-AREA-BUTTON.LORE` | `list` | A list of values | _list of 1 item_ | Tooltip lines under the item name. |
 
 <details>
@@ -3038,7 +3038,7 @@ LORE:
 | :--- | :--- | :--- | :--- | :--- |
 | `SPAWN-PICKER-MENU.AREAS.1.SLOT` | `integer` | Any integer | `0` | Inventory slot, `0` is the top-left cell. |
 | `SPAWN-PICKER-MENU.AREAS.1.MATERIAL` | `string` | Any text | `ITEM_FRAME` | Bukkit `Material` name for the icon. |
-| `SPAWN-PICKER-MENU.AREAS.1.DISPLAY-NAME` | `string` | Any text | `&#00A4FCSpawn #1` | Item name. Supports `&` colours and `&#RRGGBB` hex. |
+| `SPAWN-PICKER-MENU.AREAS.1.DISPLAY-NAME` | `string` | Any text | `&#E8AC41Spawn #1` | Item name. Supports `&` colours and `&#RRGGBB` hex. |
 | `SPAWN-PICKER-MENU.AREAS.1.LORE` | `list` | A list of values | _list of 3 items_ | Tooltip lines under the item name. |
 | `SPAWN-PICKER-MENU.AREAS.1.CUBOID` | `string` | Any text | `spawn1` | Cuboid. |
 | `SPAWN-PICKER-MENU.AREAS.1.LOCATION` | `integer` | Any integer | `1` | Location. |
@@ -3063,7 +3063,7 @@ LORE:
 | :--- | :--- | :--- | :--- | :--- |
 | `SPAWN-PICKER-MENU.AREAS.2.SLOT` | `integer` | Any integer | `1` | Inventory slot, `0` is the top-left cell. |
 | `SPAWN-PICKER-MENU.AREAS.2.MATERIAL` | `string` | Any text | `ITEM_FRAME` | Bukkit `Material` name for the icon. |
-| `SPAWN-PICKER-MENU.AREAS.2.DISPLAY-NAME` | `string` | Any text | `&#00A4FCSpawn #2` | Item name. Supports `&` colours and `&#RRGGBB` hex. |
+| `SPAWN-PICKER-MENU.AREAS.2.DISPLAY-NAME` | `string` | Any text | `&#E8AC41Spawn #2` | Item name. Supports `&` colours and `&#RRGGBB` hex. |
 | `SPAWN-PICKER-MENU.AREAS.2.LORE` | `list` | A list of values | _list of 3 items_ | Tooltip lines under the item name. |
 | `SPAWN-PICKER-MENU.AREAS.2.CUBOID` | `string` | Any text | `spawn2` | Cuboid. |
 | `SPAWN-PICKER-MENU.AREAS.2.LOCATION` | `integer` | Any integer | `2` | Location. |
@@ -3090,14 +3090,14 @@ SPAWN-PICKER-MENU:
   ANY-AREA-BUTTON:
     SLOT: 49
     MATERIAL: LIGHT_BLUE_GLAZED_TERRACOTTA
-    DISPLAY-NAME: '&#00A4FCSpawn'
+    DISPLAY-NAME: '&#E8AC41Spawn'
     LORE:
     - '&fPicks any spawn area for you'
   AREAS:
     '1':
       SLOT: 0
       MATERIAL: ITEM_FRAME
-      DISPLAY-NAME: '&#00A4FCSpawn #1'
+      DISPLAY-NAME: '&#E8AC41Spawn #1'
       LORE:
       - '&8{players}/200'
       - '&7Takes you to this'
@@ -3107,7 +3107,7 @@ SPAWN-PICKER-MENU:
     '2':
       SLOT: 1
       MATERIAL: ITEM_FRAME
-      DISPLAY-NAME: '&#00A4FCSpawn #2'
+      DISPLAY-NAME: '&#E8AC41Spawn #2'
       LORE:
       - '&8{players}/200'
       - '&7Takes you to this'

@@ -15,10 +15,10 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 
 class TablistConfigurationTest {
 
-    private static final String HEADER_TITLE = "<#00A6FF><bold>UltimateDonutSMP V2";
+    private static final String HEADER_TITLE = "<#E8AC41><bold>BagelSMP";
 
     @Test
-    void tablistHeaderUsesUltimateDonutSmpV2InBlueBold() {
+    void tablistHeaderUsesBagelSmpInBrandColorBold() {
         YamlConfiguration config = YamlConfiguration.loadConfiguration(new File("src/main/resources/config.yml"));
 
         assertTrue(config.getBoolean("TABLIST.ENABLED"));
@@ -28,9 +28,9 @@ class TablistConfigurationTest {
         assertEquals("📹", config.getString("TABLIST.ICON-MEDIA"));
         assertEquals("<#FF00A6><icon_media>", config.getString("TABLIST.MEDIA-BADGE-FORMAT"));
         assertEquals("media", config.getString("TABLIST.MEDIA-BADGE-PERMISSION"));
-        assertEquals("<#00A4FC>+", config.getString("TABLIST.DONUT-PLUS-FORMAT"));
-        assertEquals("<#00A4FC>++", config.getString("TABLIST.DONUT-PLUS-PLUS-FORMAT"));
-        assertEquals("<#00A4FC>+++", config.getString("TABLIST.DONUT-PLUS-PLUS-PLUS-FORMAT"));
+        assertEquals("<#E8AC41>+", config.getString("TABLIST.DONUT-PLUS-FORMAT"));
+        assertEquals("<#E8AC41>++", config.getString("TABLIST.DONUT-PLUS-PLUS-FORMAT"));
+        assertEquals("<#E8AC41>+++", config.getString("TABLIST.DONUT-PLUS-PLUS-PLUS-FORMAT"));
         assertEquals("<media_badge>%prefix%<donut_badge>&f<nick>%team_suffix%", config.getString("TABLIST.NAME-FORMAT"));
 
         List<String> header = config.getStringList("TABLIST.HEADER");
@@ -41,10 +41,10 @@ class TablistConfigurationTest {
         assertEquals("", header.get(3));
 
         String rendered = ColorUtils.colorize(header.get(1));
-        assertTrue(rendered.contains("UltimateDonutSMP V2"), rendered);
+        assertTrue(rendered.contains("BagelSMP"), rendered);
         assertFalse(rendered.contains("Donut SMP"), rendered);
-        assertTrue(rendered.startsWith("\u00A7x\u00A70\u00A70\u00A7A\u00A76\u00A7F\u00A7F"), rendered);
-        assertTrue(rendered.contains("\u00A7lUltimateDonutSMP V2"), rendered);
+        assertTrue(rendered.startsWith("\u00A7x\u00A7E\u00A78\u00A7A\u00A7C\u00A74\u00A71"), rendered);
+        assertTrue(rendered.contains("\u00A7lBagelSMP"), rendered);
 
         List<String> footer = config.getStringList("TABLIST.FOOTER");
         assertEquals(3, footer.size());

@@ -588,7 +588,7 @@ public class ServerWipeManager {
                         moveCommittedWorldsBeforeWorldLoad(plugin);
                     } catch (Throwable throwable) {
                         System.err.println(
-                                "[UltimateDonutSmp2] Failed to move server-wipe worlds during shutdown: "
+                                "[BagelSMP] Failed to move server-wipe worlds during shutdown: "
                                         + throwable.getMessage()
                         );
                     }

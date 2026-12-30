@@ -56,7 +56,7 @@ class ScoreboardEconomyPlaceholderTest {
     void leavesLinesWithoutEconomyTokensUntouched() throws Exception {
         // The early-out skips seven replace scans, so it has to return the line exactly as given,
         // including lines that carry other placeholders.
-        String plain = "&#00A4FC &fKills &#00A4FC%statistic_player_kills%";
+        String plain = "&#E8AC41 &fKills &#E8AC41%statistic_player_kills%";
         assertSame(plain, apply(plain));
 
         String noPlaceholder = "&7ᴘɪɴɢ: &f25ms";

@@ -10,7 +10,7 @@ read-only mode is the safer default for junior staff.
 Comment at the top of the shipped file:
 
 ```text
-UltimateDonutSMP2 - Invsee (Staff Inventory View) Configuration
+BagelSMP - Invsee (Staff Inventory View) Configuration
 ```
 
 | | |

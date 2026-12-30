@@ -16,7 +16,7 @@ block are in [Adding spawners to the Shard Shop](Economy-and-Marketplaces#adding
 Comment at the top of the shipped file:
 
 ```text
-UltimateDonutSMP2 Shop Configuration
+BagelSMP Shop Configuration
 /shop is modern DonutSMP Quick Buy with full Auction House integration.
 ```
 
@@ -531,7 +531,7 @@ QUICK-BUY:
 
 ## Section: `YOUR-ITEMS`
 
-Auction -> My Listings menu configuration Page 1 (free rank): 18 List slots + 27 Donut+ locks. Page 2: 45 Donut++ locks (all five content rows), Previous page on the left. Visual slots follow rank, not listing limit.
+Auction -> My Listings menu configuration Page 1 (free rank): 18 List slots + 27 Bagel+ locks. Page 2: 45 Bagel++ locks (all five content rows), Previous page on the left. Visual slots follow rank, not listing limit.
 
 ### Options
 
@@ -599,7 +599,7 @@ LORE:
 
 ```yaml
 LORE:
-  - '&fMore slots come with Donut&b+'
+  - '&fMore slots come with Bagel&#E8AC41+'
 ```
 
 </details>
@@ -619,7 +619,7 @@ LORE:
 
 ```yaml
 LORE:
-  - '&fEven more slots come with Donut&b++'
+  - '&fEven more slots come with Bagel&#E8AC41++'
 ```
 
 </details>
@@ -675,7 +675,7 @@ Each entry under `YOUR-ITEMS.BUTTONS` is keyed by a name you choose, and every e
 
 ```yaml
 # Auction -> My Listings menu configuration
-# Page 1 (free rank): 18 List slots + 27 Donut+ locks. Page 2: 45 Donut++ locks
+# Page 1 (free rank): 18 List slots + 27 Bagel+ locks. Page 2: 45 Bagel++ locks
 # (all five content rows), Previous page on the left. Visual slots follow rank, not listing limit.
 YOUR-ITEMS:
   TITLE: 'Auction -> My Listings'
@@ -698,12 +698,12 @@ YOUR-ITEMS:
     MATERIAL: RED_STAINED_GLASS_PANE
     NAME: '&cLocked'
     LORE:
-    - '&fMore slots come with Donut&b+'
+    - '&fMore slots come with Bagel&#E8AC41+'
   LOCKED-PLUS-SLOT:
     MATERIAL: RED_STAINED_GLASS_PANE
     NAME: '&cLocked'
     LORE:
-    - '&fEven more slots come with Donut&b++'
+    - '&fEven more slots come with Bagel&#E8AC41++'
   ACTIVE-ITEM:
     PRICE-FORMAT: '&7Price: &a${price}'
     EXPIRES-FORMAT: '&7Expires in: &e{time}'

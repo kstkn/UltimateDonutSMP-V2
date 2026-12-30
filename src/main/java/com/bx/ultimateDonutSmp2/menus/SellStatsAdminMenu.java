@@ -356,7 +356,7 @@ public class SellStatsAdminMenu extends BaseMenu {
 
                 try (PrintWriter writer = new PrintWriter(new FileWriter(reportFile, StandardCharsets.UTF_8))) {
                     writer.println("=================================================");
-                    writer.println("   ULTIMATEDONUTSMP2 - ADMIN SELL STATISTICS REPORT");
+                    writer.println("   BAGELSMP - ADMIN SELL STATISTICS REPORT");
                     writer.println("   Generated At: " + dateStr);
                     writer.println("=================================================");
                     writer.println("Global Summary:");

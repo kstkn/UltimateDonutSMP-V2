@@ -1347,9 +1347,9 @@ public class TablistManager {
             }
         } catch (Throwable ignored) {
         }
-        String plus3Format = config().getString("TABLIST.DONUT-PLUS-PLUS-PLUS-FORMAT", "<#00A4FC>+++");
-        String plus2Format = config().getString("TABLIST.DONUT-PLUS-PLUS-FORMAT", "<#00A4FC>++");
-        String plus1Format = config().getString("TABLIST.DONUT-PLUS-FORMAT", "<#00A4FC>+");
+        String plus3Format = config().getString("TABLIST.DONUT-PLUS-PLUS-PLUS-FORMAT", "<#E8AC41>+++");
+        String plus2Format = config().getString("TABLIST.DONUT-PLUS-PLUS-FORMAT", "<#E8AC41>++");
+        String plus1Format = config().getString("TABLIST.DONUT-PLUS-FORMAT", "<#E8AC41>+");
 
         if (hasLivePermission(player, "ultimatedonutsmp2.donutplusplusplus") || hasLivePermission(player, "donutplusplusplus")) {
             return plus3Format;

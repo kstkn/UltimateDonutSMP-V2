@@ -13,7 +13,7 @@ an interrupted wipe resumes on the next boot.
 Comment at the top of the shipped file:
 
 ```text
-UltimateDonutSMP2 - Server Wipe (Season Reset) Configuration
+BagelSMP - Server Wipe (Season Reset) Configuration
 ```
 
 | | |

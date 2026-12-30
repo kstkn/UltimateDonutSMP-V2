@@ -657,7 +657,7 @@ class Page(object):
             self.w(intro.strip())
             self.w()
         useful_header = [c for c in clean_comment_block(self.header)
-                         if not c.lower().startswith('ultimatedonutsmp2 setup')
+                         if not c.lower().startswith(('bagelsmp setup', 'ultimatedonutsmp2 setup'))
                          and 'keep indentation' not in c.lower()]
         if useful_header and len(' '.join(useful_header)) > 40:
             self.w('Comment at the top of the shipped file:')
@@ -804,7 +804,7 @@ plugin.
 - In a list every line has a box. Empty a box to remove its line. Lines that were empty before stay.
 - Language files are not offered there, they have thousands of texts.
 - It needs dialogs, so it works on Paper, Purpur, Pufferfish and Folia. On Spigot, edit the files by hand.
-- `/uds2a ranks` sets up the three donut ranks in LuckPerms. That needs LuckPerms and PlaceholderAPI.
+- `/uds2a ranks` sets up the three Bagel ranks in LuckPerms. That needs LuckPerms and PlaceholderAPI.
 
 ## I want to\u2026
 

@@ -14,7 +14,7 @@ economy. Listing limits are also permission-tiered through
 Comment at the top of the shipped file:
 
 ```text
-UltimateDonutSMP2 - Auction House Configuration
+BagelSMP - Auction House Configuration
 ```
 
 | | |
@@ -485,7 +485,7 @@ Automated Auction House Bot System Configuration
 
 ```yaml
 BOT_NAMES:
-  - 'DonutBot'
+  - 'BagelBot'
   - 'AuctionBot'
   - 'ShopKeeper'
 ```
@@ -527,7 +527,7 @@ BOTS:
   MAX_DURATION_HOURS: 48
   # List of bot names displayed as sellers
   BOT_NAMES:
-    - "DonutBot"
+    - "BagelBot"
     - "AuctionBot"
     - "ShopKeeper"
   # Items that bots can list on the Auction House

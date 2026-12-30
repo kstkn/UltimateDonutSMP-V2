@@ -1,5 +1,5 @@
 # ==============================================================================
-# UltimateDonutSMP2 - Player Item Orders Configuration
+# BagelSMP - Player Item Orders Configuration
 # ==============================================================================
 
 # General Order system settings
@@ -158,7 +158,7 @@ GUI:
     ITEMS_PER_PAGE: 45
     VISIBLE_SLOTS: 18
     DONUT_PLUS_SLOTS: 45
-    # Page 2 fills all five content rows with Donut++ locks (Design/Orders/Your Orders/Next Page).
+    # Page 2 fills all five content rows with Bagel++ locks (Design/Orders/Your Orders/Next Page).
     PLUS_PAGE_SLOTS: 45
     BUTTONS:
       NEW:

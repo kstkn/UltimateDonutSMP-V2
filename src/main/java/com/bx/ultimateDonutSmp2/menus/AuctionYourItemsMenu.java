@@ -512,8 +512,8 @@ public class AuctionYourItemsMenu extends BaseMenu {
         var shopCfg = plugin.getConfigManager().getShop();
         String path = plusPlus ? "YOUR-ITEMS.LOCKED-PLUS-SLOT" : "YOUR-ITEMS.LOCKED-SLOT";
         String loreFallback = plusPlus
-                ? "&fEven more slots come with Donut&b++"
-                : "&fMore slots come with Donut&b+";
+                ? "&fEven more slots come with Bagel&#E8AC41++"
+                : "&fMore slots come with Bagel&#E8AC41+";
         return chrome(
                 ItemUtils.parseMaterial(shopCfg.getString(path + ".MATERIAL",
                         shopCfg.getString("YOUR-ITEMS.LOCKED-SLOT.MATERIAL", "RED_STAINED_GLASS_PANE"))),

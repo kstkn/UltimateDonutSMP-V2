@@ -23,7 +23,7 @@ class FeatureCommandMapProofTest {
         FeatureManager.Feature[] features = FeatureManager.featuresForCommand("pvp");
         assertTrue(
                 Arrays.asList(features).contains(FeatureManager.Feature.PVP_ARENA),
-                "Wiki lists PVP_ARENA as a command feature group and UltimateDonutSmp2 wraps /pvp "
+                "Wiki lists PVP_ARENA as a command feature group and BagelSMP wraps /pvp "
                         + "with FeatureCommandExecutor(PVP_ARENA). featuresForCommand must include it "
                         + "so UNREGISTER and tab suppression apply."
         );
